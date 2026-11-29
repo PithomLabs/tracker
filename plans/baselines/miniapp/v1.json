@@ -1,0 +1,949 @@
+{
+  "project": "miniapp",
+  "version": "v1",
+  "status": "proposed",
+  "created_at": "2026-11-29T03:23:00.189701726Z",
+  "repo_states": [
+    {
+      "project": "miniapp",
+      "repo": "miniapp",
+      "path": "/home/chaschel/Documents/go/miniapp",
+      "remote": "https://github.com/PithomLabs/miniapp",
+      "branch": "main",
+      "head": "f5525f7674ae29f17f973808ed32833cfa838c42",
+      "clean": true,
+      "status_porcelain": "",
+      "inspected_at": "2026-11-29T03:23:00.180576463Z"
+    }
+  ],
+  "sources": [
+    {
+      "path": "miniapp:docs/roadmap.md",
+      "sha256": "sha256:af317d4034979e1562fb8b4844699e82762e37dcdb3443becfc7e07bcc2819fc"
+    },
+    {
+      "path": "miniapp:docs/roadmap3.md",
+      "sha256": "sha256:f01a6fda19c2dac5fa3d1489a38ccf96216243476386ae33a3f386773baf015b"
+    },
+    {
+      "path": "miniapp:docs/roadmap_classd.md",
+      "sha256": "sha256:c5be3fe004fc6a7d4c4c58054c1fced3b9317780fab442634880159cd89a5de5"
+    },
+    {
+      "path": "miniapp:docs/roadmap_dx.md",
+      "sha256": "sha256:ebdfda28bdbdc4ed6ce26010cdaca0d0e29d5c03f2c8b6f372ff21721aef1cd5"
+    },
+    {
+      "path": "miniapp:docs/roadmap_observability.md",
+      "sha256": "sha256:e5fb16e52bd525d920701230f971dea0c9a4f09eb7af66f1b44055025fb8ddc4"
+    },
+    {
+      "path": "miniapp:docs/roadmap_security.md",
+      "sha256": "sha256:8b12f28d5500320a4955ec1235634104cd8541f72cd28b19ddb991513ff3242a"
+    },
+    {
+      "path": "miniapp:docs/architecture/foundational-roadmap.md",
+      "sha256": "sha256:a8f54cdf6bca22b6ad6b25f989468a662547aa22b4af0c9234fc09d671e866e5"
+    }
+  ],
+  "items": [
+    {
+      "id": "TRK-MINIAPP-0001",
+      "title": "**1. Where we are today**",
+      "kind": "section",
+      "source_ref": "miniapp:docs/roadmap.md#L7"
+    },
+    {
+      "id": "TRK-MINIAPP-0002",
+      "title": "**Phase 0 — Core architecture and enabling proofs**",
+      "kind": "section",
+      "scope": "Implementation complete; G0-Core pending",
+      "source_ref": "miniapp:docs/roadmap.md#L9"
+    },
+    {
+      "id": "TRK-MINIAPP-0003",
+      "title": "**3, 5**",
+      "kind": "section",
+      "scope": "Fresh technical evidence for G0 conditions",
+      "source_ref": "miniapp:docs/roadmap.md#L15"
+    },
+    {
+      "id": "TRK-MINIAPP-0004",
+      "title": "**2, 9, 10**",
+      "kind": "section",
+      "scope": "Previously reported PASS",
+      "source_ref": "miniapp:docs/roadmap.md#L19"
+    },
+    {
+      "id": "TRK-MINIAPP-0005",
+      "title": "**1, 4, 6, 11**",
+      "kind": "section",
+      "scope": "Still require adjudication or evidence closure",
+      "source_ref": "miniapp:docs/roadmap.md#L23"
+    },
+    {
+      "id": "TRK-MINIAPP-0006",
+      "title": "**7, 8**",
+      "kind": "section",
+      "scope": "Owner-dependent blockers",
+      "source_ref": "miniapp:docs/roadmap.md#L27"
+    },
+    {
+      "id": "TRK-MINIAPP-0007",
+      "title": "**2. The roadmap — from foundation to production**",
+      "kind": "section",
+      "children": [
+        "TRK-MINIAPP-0008"
+      ],
+      "scope": "The governing roadmap is `docs/plan4.2.md`, §19, with its readiness conditions in §23.",
+      "source_ref": "miniapp:docs/roadmap.md#L51"
+    },
+    {
+      "id": "TRK-MINIAPP-0008",
+      "title": "**Miniapp implementation roadmap**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0007",
+      "scope": "1. **Phase 0 — Core architecture contracts and enabling proofs**",
+      "source_ref": "miniapp:docs/roadmap.md#L55"
+    },
+    {
+      "id": "TRK-MINIAPP-0009",
+      "title": "**3. What each phase actually delivers**",
+      "kind": "section",
+      "children": [
+        "TRK-MINIAPP-0010",
+        "TRK-MINIAPP-0011",
+        "TRK-MINIAPP-0012",
+        "TRK-MINIAPP-0013",
+        "TRK-MINIAPP-0014",
+        "TRK-MINIAPP-0015"
+      ],
+      "scope": "This is where I would concentrate attention.",
+      "source_ref": "miniapp:docs/roadmap.md#L105"
+    },
+    {
+      "id": "TRK-MINIAPP-0010",
+      "title": "**Phase 1 — Build the framework, not another collection of proofs**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0009",
+      "scope": "Highest development priority",
+      "source_ref": "miniapp:docs/roadmap.md#L109"
+    },
+    {
+      "id": "TRK-MINIAPP-0011",
+      "title": "**Phase 2 — Connect to real business systems safely**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0009",
+      "scope": "This is where the framework starts becoming useful to customers with actual SaaS accounts.",
+      "source_ref": "miniapp:docs/roadmap.md#L156"
+    },
+    {
+      "id": "TRK-MINIAPP-0012",
+      "title": "**Phase 3 — Add the job and batch execution model**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0009",
+      "scope": "This phase establishes:",
+      "source_ref": "miniapp:docs/roadmap.md#L164"
+    },
+    {
+      "id": "TRK-MINIAPP-0013",
+      "title": "**Phase 4 — Make external writes safe**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0009",
+      "scope": "This is a particularly consequential phase.",
+      "source_ref": "miniapp:docs/roadmap.md#L176"
+    },
+    {
+      "id": "TRK-MINIAPP-0014",
+      "title": "**Phase 5 — Expand the catalog and introduce controlled untrusted execution**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0009",
+      "scope": "The roadmap names additional miniapps such as:",
+      "source_ref": "miniapp:docs/roadmap.md#L193"
+    },
+    {
+      "id": "TRK-MINIAPP-0015",
+      "title": "**Phase 6 — Try to falsify the production claims**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0009",
+      "scope": "This is where you prove the entire system survives realistic failure:",
+      "source_ref": "miniapp:docs/roadmap.md#L205"
+    },
+    {
+      "id": "TRK-MINIAPP-0016",
+      "title": "**4. Prioritized next tasks**",
+      "kind": "section",
+      "scope": "Here is the order I recommend, based on impact and dependencies rather than convenience.",
+      "source_ref": "miniapp:docs/roadmap.md#L219"
+    },
+    {
+      "id": "TRK-MINIAPP-0017",
+      "title": "**5. Owner decisions to settle now**",
+      "kind": "section",
+      "scope": "I would consolidate these decisions rather than opening another technical investigation.",
+      "source_ref": "miniapp:docs/roadmap.md#L265"
+    },
+    {
+      "id": "TRK-MINIAPP-0018",
+      "title": "**6. What I would do next, concretely**",
+      "kind": "section",
+      "scope": "I would assign the next task this name:",
+      "source_ref": "miniapp:docs/roadmap.md#L295"
+    },
+    {
+      "id": "TRK-MINIAPP-0019",
+      "title": "**Miniapp roadmap — where we are and what's next**",
+      "kind": "section",
+      "children": [
+        "TRK-MINIAPP-0020",
+        "TRK-MINIAPP-0021",
+        "TRK-MINIAPP-0022",
+        "TRK-MINIAPP-0023",
+        "TRK-MINIAPP-0024",
+        "TRK-MINIAPP-0025"
+      ],
+      "scope": "**Phase 1 — Foundation**",
+      "source_ref": "miniapp:docs/roadmap3.md#L1"
+    },
+    {
+      "id": "TRK-MINIAPP-0020",
+      "title": "**1. What happens now: Phase 2**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0019",
+      "scope": "The approved Prompt 22 work order divides the work into six stages.",
+      "source_ref": "miniapp:docs/roadmap3.md#L27"
+    },
+    {
+      "id": "TRK-MINIAPP-0021",
+      "title": "**2. What Phase 2 must actually deliver**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0019",
+      "scope": "The central architectural milestone is this:",
+      "source_ref": "miniapp:docs/roadmap3.md#L70"
+    },
+    {
+      "id": "TRK-MINIAPP-0022",
+      "title": "**The effect authorization boundary**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0019",
+      "scope": "**Workflow requests an effect**",
+      "source_ref": "miniapp:docs/roadmap3.md#L74"
+    },
+    {
+      "id": "TRK-MINIAPP-0023",
+      "title": "**3. What comes after Phase 2**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0019",
+      "scope": "Once Phase 2 passes its own acceptance review, the broader roadmap resumes.",
+      "source_ref": "miniapp:docs/roadmap3.md#L106"
+    },
+    {
+      "id": "TRK-MINIAPP-0024",
+      "title": "**4. The engineering rules that apply throughout**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0019",
+      "criteria": [
+        "**Evidence before acceptance:** actual PostgreSQL execution, reproducible red/green tests, exact digests, and explicit residuals."
+      ],
+      "scope": "Keep these decisions visible as the project grows:",
+      "source_ref": "miniapp:docs/roadmap3.md#L118"
+    },
+    {
+      "id": "TRK-MINIAPP-0025",
+      "title": "**5. The immediate next action**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0019",
+      "scope": "The next task is **Prompt 22, Stage 0**—not coding `authorizeAttempt` immediately.",
+      "source_ref": "miniapp:docs/roadmap3.md#L129"
+    },
+    {
+      "id": "TRK-MINIAPP-0026",
+      "title": "**Simplifying Class D workflow development in Miniapp**",
+      "kind": "section",
+      "children": [
+        "TRK-MINIAPP-0027",
+        "TRK-MINIAPP-0028",
+        "TRK-MINIAPP-0034",
+        "TRK-MINIAPP-0035",
+        "TRK-MINIAPP-0036",
+        "TRK-MINIAPP-0037",
+        "TRK-MINIAPP-0038",
+        "TRK-MINIAPP-0039"
+      ],
+      "scope": "My recommendation is to borrow **Rea's developer experience, not its Restate architecture**. Keep DBOS as the durable execution engine and make Miniapp the layer that turns DBOS into a safe, business-oriented workflow programming model.",
+      "source_ref": "miniapp:docs/roadmap_classd.md#L1"
+    },
+    {
+      "id": "TRK-MINIAPP-0027",
+      "title": "**1. The proposed developer experience**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0026",
+      "scope": "Today, a developer must understand too much of DBOS and Miniapp's internal lifecycle. The target should be ordinary, sequential Go code with a handful of framework-owned operations:",
+      "source_ref": "miniapp:docs/roadmap_classd.md#L17"
+    },
+    {
+      "id": "TRK-MINIAPP-0028",
+      "title": "**2. How the Rea ideas map to DBOS**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0026",
+      "children": [
+        "TRK-MINIAPP-0029",
+        "TRK-MINIAPP-0030",
+        "TRK-MINIAPP-0031",
+        "TRK-MINIAPP-0032",
+        "TRK-MINIAPP-0033"
+      ],
+      "scope": "The important thing is that these mappings are not all one-to-one replacements.",
+      "source_ref": "miniapp:docs/roadmap_classd.md#L31"
+    },
+    {
+      "id": "TRK-MINIAPP-0029",
+      "title": "**Durable execution and transactions**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0028",
+      "scope": "DBOS already gives us the foundation. A registered workflow is an ordinary Go function, and completed steps are replayed from their checkpoints after recovery.\u0026#x20;",
+      "source_ref": "miniapp:docs/roadmap_classd.md#L47"
+    },
+    {
+      "id": "TRK-MINIAPP-0030",
+      "title": "**Workflow identity and entity serialization**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0028",
+      "scope": "This is one of the most promising simplifications.",
+      "source_ref": "miniapp:docs/roadmap_classd.md#L71"
+    },
+    {
+      "id": "TRK-MINIAPP-0031",
+      "title": "**Approval and waiting**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0028",
+      "scope": "This is probably the easiest place to remove visible complexity from a miniapp.",
+      "source_ref": "miniapp:docs/roadmap_classd.md#L103"
+    },
+    {
+      "id": "TRK-MINIAPP-0032",
+      "title": "**Cancellation**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0028",
+      "scope": "DBOS provides durable workflow cancellation, but an executing step is not necessarily interrupted immediately. Cancellation takes effect at the next durable operation; long-running steps need cooperative cancellation.\u0026#x20;",
+      "source_ref": "miniapp:docs/roadmap_classd.md#L143"
+    },
+    {
+      "id": "TRK-MINIAPP-0033",
+      "title": "**Determinism and reusable helpers**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0028",
+      "scope": "This is where I would borrow most heavily from Rea.",
+      "source_ref": "miniapp:docs/roadmap_classd.md#L169"
+    },
+    {
+      "id": "TRK-MINIAPP-0034",
+      "title": "**3. What the developer should actually write**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0026",
+      "scope": "Consider employee onboarding as an illustrative Class D workflow.",
+      "source_ref": "miniapp:docs/roadmap_classd.md#L197"
+    },
+    {
+      "id": "TRK-MINIAPP-0035",
+      "title": "**4. What must remain framework-owned**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0026",
+      "criteria": [
+        "Which decisions require human approval."
+      ],
+      "scope": "This is the boundary I would protect particularly carefully.",
+      "source_ref": "miniapp:docs/roadmap_classd.md#L278"
+    },
+    {
+      "id": "TRK-MINIAPP-0036",
+      "title": "**5. What not to copy from Rea blindly**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0026",
+      "scope": "The Rea retrospective is useful, but a few distinctions matter:",
+      "source_ref": "miniapp:docs/roadmap_classd.md#L304"
+    },
+    {
+      "id": "TRK-MINIAPP-0037",
+      "title": "**6. Implementation strategy**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0026",
+      "scope": "I would not turn this into a large P2 redesign. Finish the current P2 lifecycle and correctness work first. Then build the authoring layer as a separate, measurable improvement.",
+      "source_ref": "miniapp:docs/roadmap_classd.md#L325"
+    },
+    {
+      "id": "TRK-MINIAPP-0038",
+      "title": "**7. How we measure whether the simplification worked**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0026",
+      "scope": "I would use five measurable acceptance criteria:",
+      "source_ref": "miniapp:docs/roadmap_classd.md#L345"
+    },
+    {
+      "id": "TRK-MINIAPP-0039",
+      "title": "**My architectural recommendation**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0026",
+      "scope": "Build **Miniapp Class D Workflow Kit**, a thin, strongly typed Go authoring layer over DBOS, with five primary operations: `Step`, `Transaction`, `Effect`, `Approval`, and `Cancel`.",
+      "source_ref": "miniapp:docs/roadmap_classd.md#L357"
+    },
+    {
+      "id": "TRK-MINIAPP-0040",
+      "title": "prompt",
+      "kind": "section",
+      "children": [
+        "TRK-MINIAPP-0041"
+      ],
+      "scope": "just to clarify, Miniapp is becoming a huge library with a lot of rules as cognitive load for a dev not to mention the security and observability roadmap ahead, how do we ensure that these are being used and enforced? I mean the framework should ensure that these are all incorporated automatically, the goal is that devs are supposed to write business logic only with the Miniapp framework taking care of all the necessary details automatically",
+      "source_ref": "miniapp:docs/roadmap_dx.md#L1"
+    },
+    {
+      "id": "TRK-MINIAPP-0041",
+      "title": "answer",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0040",
+      "scope": "I think you have identified one of the most important architectural challenges in Miniapp. And I would go further: **Miniapp should be designed so that developers cannot accidentally omit critical framework responsibilities simply because they forgot to follow a rule.**",
+      "source_ref": "miniapp:docs/roadmap_dx.md#L5"
+    },
+    {
+      "id": "TRK-MINIAPP-0042",
+      "title": "**1. The fundamental principle: framework-owned mechanics, application-owned business decisions**",
+      "kind": "section",
+      "scope": "We need a very clear division of responsibility.",
+      "source_ref": "miniapp:docs/roadmap_dx.md#L17"
+    },
+    {
+      "id": "TRK-MINIAPP-0043",
+      "title": "**2. Build a Miniapp Runtime Kernel**",
+      "kind": "section",
+      "children": [
+        "TRK-MINIAPP-0044",
+        "TRK-MINIAPP-0045"
+      ],
+      "scope": "I recommend making this the central architectural concept.",
+      "source_ref": "miniapp:docs/roadmap_dx.md#L48"
+    },
+    {
+      "id": "TRK-MINIAPP-0044",
+      "title": "**Miniapp Runtime Kernel**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0043",
+      "scope": "One execution boundary. Multiple invocation surfaces.",
+      "source_ref": "miniapp:docs/roadmap_dx.md#L54"
+    },
+    {
+      "id": "TRK-MINIAPP-0045",
+      "title": "**Runtime Kernel**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0043",
+      "scope": "**Security enforcement**",
+      "source_ref": "miniapp:docs/roadmap_dx.md#L68"
+    },
+    {
+      "id": "TRK-MINIAPP-0046",
+      "title": "**3. Developers should register capabilities, not assemble infrastructure**",
+      "kind": "section",
+      "scope": "I would simplify the public programming model around a concept called a **Business Capability**.",
+      "source_ref": "miniapp:docs/roadmap_dx.md#L114"
+    },
+    {
+      "id": "TRK-MINIAPP-0047",
+      "title": "**4. Enforce automatically at multiple levels**",
+      "kind": "section",
+      "scope": "This is the most important part of your question.",
+      "source_ref": "miniapp:docs/roadmap_dx.md#L157"
+    },
+    {
+      "id": "TRK-MINIAPP-0048",
+      "title": "**5. Observability should be invisible to the application developer**",
+      "kind": "section",
+      "scope": "This is where I would be especially opinionated.",
+      "source_ref": "miniapp:docs/roadmap_dx.md#L189"
+    },
+    {
+      "id": "TRK-MINIAPP-0049",
+      "title": "**6. Security should also be invisible, but never implicit in authority**",
+      "kind": "section",
+      "scope": "The same approach applies to security.",
+      "source_ref": "miniapp:docs/roadmap_dx.md#L224"
+    },
+    {
+      "id": "TRK-MINIAPP-0050",
+      "title": "**7. Avoid turning Miniapp into a giant public API**",
+      "kind": "section",
+      "scope": "Here is a danger I want to highlight.",
+      "source_ref": "miniapp:docs/roadmap_dx.md#L267"
+    },
+    {
+      "id": "TRK-MINIAPP-0051",
+      "title": "**8. Make conformance part of the definition of a framework feature**",
+      "kind": "section",
+      "scope": "This is how we ensure future features do not gradually erode the architecture.",
+      "source_ref": "miniapp:docs/roadmap_dx.md#L289"
+    },
+    {
+      "id": "TRK-MINIAPP-0052",
+      "title": "**9. The next architectural work should be Developer Experience and Enforcement Architecture**",
+      "kind": "section",
+      "children": [
+        "TRK-MINIAPP-0053",
+        "TRK-MINIAPP-0054",
+        "TRK-MINIAPP-0055",
+        "TRK-MINIAPP-0056"
+      ],
+      "scope": "I recommend one additional deliverable alongside the two contracts we already prioritized.",
+      "source_ref": "miniapp:docs/roadmap_dx.md#L305"
+    },
+    {
+      "id": "TRK-MINIAPP-0053",
+      "title": "**Miniapp foundational architecture**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0052",
+      "scope": "**1. Security Contract**",
+      "source_ref": "miniapp:docs/roadmap_dx.md#L309"
+    },
+    {
+      "id": "TRK-MINIAPP-0054",
+      "title": "**My strongest recommendation**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0052",
+      "scope": "Make this a permanent Miniapp doctrine:",
+      "source_ref": "miniapp:docs/roadmap_dx.md#L341"
+    },
+    {
+      "id": "TRK-MINIAPP-0055",
+      "title": "**Miniapp Developer Experience and Enforcement Doctrine**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0052",
+      "scope": "**1. The developer writes business logic. Miniapp owns the execution mechanics.**",
+      "source_ref": "miniapp:docs/roadmap_dx.md#L359"
+    },
+    {
+      "id": "TRK-MINIAPP-0056",
+      "title": "**Locked roadmap sequence**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0052",
+      "scope": "1. Complete Prompt28 Gate 2 and the approved Settle operator work. 2. Define the coordinated Security and Observability Contracts. 3. Define the Developer Experience and Enforcement Architecture. 4. Implement shared foundations against existing A and D paths. 5. Accelerate B and C with all three foundations integrated. 6. Establish cross-class conformance for A–D.",
+      "source_ref": "miniapp:docs/roadmap_dx.md#L399"
+    },
+    {
+      "id": "TRK-MINIAPP-0057",
+      "title": "prompt",
+      "kind": "section",
+      "children": [
+        "TRK-MINIAPP-0058"
+      ],
+      "scope": "up to this moment, read docs/observability.md, how does our codebase enable observability as far as metrics, logs, traces are concerned, the goal is to enable robust bug tracking",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L1"
+    },
+    {
+      "id": "TRK-MINIAPP-0058",
+      "title": "answer",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0057",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L6"
+    },
+    {
+      "id": "TRK-MINIAPP-0059",
+      "title": "**Observability in Miniapp: current capabilities and gaps**",
+      "kind": "section",
+      "children": [
+        "TRK-MINIAPP-0060",
+        "TRK-MINIAPP-0061",
+        "TRK-MINIAPP-0066",
+        "TRK-MINIAPP-0070",
+        "TRK-MINIAPP-0071",
+        "TRK-MINIAPP-0072",
+        "TRK-MINIAPP-0073",
+        "TRK-MINIAPP-0074",
+        "TRK-MINIAPP-0075",
+        "TRK-MINIAPP-0076",
+        "TRK-MINIAPP-0081",
+        "TRK-MINIAPP-0082",
+        "TRK-MINIAPP-0083",
+        "TRK-MINIAPP-0084",
+        "TRK-MINIAPP-0085"
+      ],
+      "scope": "After reading `observability.md`, my assessment is:",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L8"
+    },
+    {
+      "id": "TRK-MINIAPP-0060",
+      "title": "**Current observability maturity**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0059",
+      "scope": "**Durable auditability**",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L18"
+    },
+    {
+      "id": "TRK-MINIAPP-0061",
+      "title": "**1. What the codebase currently gives us**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0059",
+      "children": [
+        "TRK-MINIAPP-0062",
+        "TRK-MINIAPP-0063",
+        "TRK-MINIAPP-0064",
+        "TRK-MINIAPP-0065"
+      ],
+      "scope": "There are four particularly valuable capabilities.",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L56"
+    },
+    {
+      "id": "TRK-MINIAPP-0062",
+      "title": "**A. Structured logs**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0061",
+      "scope": "The codebase produces structured log lines accompanying durable state transitions.",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L60"
+    },
+    {
+      "id": "TRK-MINIAPP-0063",
+      "title": "**B. Durable audit records**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0061",
+      "scope": "This is considerably more interesting.",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L82"
+    },
+    {
+      "id": "TRK-MINIAPP-0064",
+      "title": "**C. Effects ledger and UNKNOWN quarantine**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0061",
+      "scope": "This is arguably one of Miniapp's strongest debugging features.",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L102"
+    },
+    {
+      "id": "TRK-MINIAPP-0065",
+      "title": "**D. Deterministic workflow analysis**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0061",
+      "scope": "The `analyzer/determinism` package prevents certain nondeterministic workflow patterns before they reach production.",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L138"
+    },
+    {
+      "id": "TRK-MINIAPP-0066",
+      "title": "**2. What is missing for robust bug tracking?**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0059",
+      "children": [
+        "TRK-MINIAPP-0067",
+        "TRK-MINIAPP-0068",
+        "TRK-MINIAPP-0069"
+      ],
+      "scope": "The missing pieces become clearer when we look at the three traditional observability pillars.",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L154"
+    },
+    {
+      "id": "TRK-MINIAPP-0067",
+      "title": "**Metrics: How often and how badly?**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0066",
+      "scope": "There is currently no metrics layer.",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L158"
+    },
+    {
+      "id": "TRK-MINIAPP-0068",
+      "title": "**Logs: What exactly happened?**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0066",
+      "scope": "The current structured logs are a foundation, but we need a centralized searchable destination.",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L186"
+    },
+    {
+      "id": "TRK-MINIAPP-0069",
+      "title": "**Traces: Where did the time go?**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0066",
+      "scope": "This is currently the most obvious gap for diagnosing distributed execution.",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L202"
+    },
+    {
+      "id": "TRK-MINIAPP-0070",
+      "title": "**3. What I recommend building**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0059",
+      "scope": "I would not build a Datadog or Kibana competitor.",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L236"
+    },
+    {
+      "id": "TRK-MINIAPP-0071",
+      "title": "**Proposed Miniapp observability architecture**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0059",
+      "scope": "**Miniapp execution runtime**",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L244"
+    },
+    {
+      "id": "TRK-MINIAPP-0072",
+      "title": "**4. The most important design decision: correlation**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0059",
+      "scope": "I would make correlation a first-class framework capability.",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L293"
+    },
+    {
+      "id": "TRK-MINIAPP-0073",
+      "title": "**5. How observability should differ across A–D**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0059",
+      "scope": "The instrumentation should be shared, but execution-specific spans and metrics should reflect each engine's actual behavior.",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L315"
+    },
+    {
+      "id": "TRK-MINIAPP-0074",
+      "title": "**6. My recommended development priorities**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0059",
+      "scope": "I would make observability a distinct foundational workstream, not mix a full observability implementation into the remaining authorization corrections.",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L330"
+    },
+    {
+      "id": "TRK-MINIAPP-0075",
+      "title": "**7. The outcome we should aim for**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0059",
+      "scope": "A developer or operator should be able to answer these questions in minutes, not hours:",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L352"
+    },
+    {
+      "id": "TRK-MINIAPP-0076",
+      "title": "**Miniapp Observability — Locked Decision**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0059",
+      "children": [
+        "TRK-MINIAPP-0077",
+        "TRK-MINIAPP-0078",
+        "TRK-MINIAPP-0079",
+        "TRK-MINIAPP-0080"
+      ],
+      "scope": "**Objective:** Make Miniapp's execution behavior understandable, diagnosable, traceable, and measurable across all four execution classes: A, B, C, and D.",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L379"
+    },
+    {
+      "id": "TRK-MINIAPP-0077",
+      "title": "**The four pillars**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0076",
+      "scope": "These are complementary mechanisms, not substitutes for one another.",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L385"
+    },
+    {
+      "id": "TRK-MINIAPP-0078",
+      "title": "**Cross-class requirement**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0076",
+      "scope": "Observability must be a shared framework capability, with execution-specific instrumentation:",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L396"
+    },
+    {
+      "id": "TRK-MINIAPP-0079",
+      "title": "**Architectural requirements**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0076",
+      "scope": "1. **OpenTelemetry integration** for traces, metrics, and logs, with an OTLP-compatible export path. 2. **End-to-end correlation** across `invocation_id`, `run_id`/`workflow_id`, `business_op_id`, `effect_id`, `attempt_id`, `trace_id`, and `span_id`. 3. **Operational metrics** covering latency, throughput, failures, retries, queue delays, worker saturation, database contention, workflow progress, and ambiguous effects. 4. **Structured, searchable logs** with consistent fields and trace correlation. 5. **Security-conscious instrumentation:** no credentials, tokens, secrets, or sensitive payloads in telemetry; controlled metric cardinality. 6. **Operational readiness:** dashboards, alerts, and SLOs for important execution and reliability guarantees. 7. **A testable observability contract:** instrumentation must be verifiable through automated tests, not merely present in source code.",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L407"
+    },
+    {
+      "id": "TRK-MINIAPP-0080",
+      "title": "**Sequencing decision**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0076",
+      "scope": "This priority does not silently expand Prompt28 or weaken its existing acceptance criteria.",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L417"
+    },
+    {
+      "id": "TRK-MINIAPP-0081",
+      "title": "prompt",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0059",
+      "scope": "in that case, we should also fast track implementing class B and C components before we can integrate the observability layer per above, is that right?",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L434"
+    },
+    {
+      "id": "TRK-MINIAPP-0082",
+      "title": "answer",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0059",
+      "scope": "Not quite. **We should fast-track Class B and C, but we should not make their completion a prerequisite for observability.** In fact, I recommend the opposite: establish the observability contract before implementing B and C, so that they are observable by design rather than retrofitted later.",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L438"
+    },
+    {
+      "id": "TRK-MINIAPP-0083",
+      "title": "**Recommended sequence**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0059",
+      "scope": "1. **Complete Prompt28 and Gate2.**",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L444"
+    },
+    {
+      "id": "TRK-MINIAPP-0084",
+      "title": "**Why this order matters**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0059",
+      "scope": "Consider a single business operation that begins in Class A, dispatches work through Class B, executes a bounded pipeline in Class C, and eventually triggers a durable Class D workflow.",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L462"
+    },
+    {
+      "id": "TRK-MINIAPP-0085",
+      "title": "**My architectural recommendation**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0059",
+      "scope": "I would make this a formal Miniapp principle:",
+      "source_ref": "miniapp:docs/roadmap_observability.md#L496"
+    },
+    {
+      "id": "TRK-MINIAPP-0086",
+      "title": "prompt",
+      "kind": "section",
+      "children": [
+        "TRK-MINIAPP-0087",
+        "TRK-MINIAPP-0088",
+        "TRK-MINIAPP-0089",
+        "TRK-MINIAPP-0090",
+        "TRK-MINIAPP-0091",
+        "TRK-MINIAPP-0092",
+        "TRK-MINIAPP-0093",
+        "TRK-MINIAPP-0094",
+        "TRK-MINIAPP-0095"
+      ],
+      "scope": "I want Miniapp to be the business logic layer for Go apps but since observability is a cross-cutting concern, would adding authentication and authorization add to the complexity of the project? my thinking is that we are exposing Miniapp as API, MCP and CLI so we might as well protect it from rogue AI agents, humans, bots and whatnot? I mean security should be designed from the get go, not bolted on after",
+      "source_ref": "miniapp:docs/roadmap_security.md#L1"
+    },
+    {
+      "id": "TRK-MINIAPP-0087",
+      "title": "answer",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0086",
+      "scope": "Your thinking is right. In fact, I would elevate **security to the same foundational architectural level as observability**, and I would establish its contract before accelerating Classes B and C.",
+      "source_ref": "miniapp:docs/roadmap_security.md#L5"
+    },
+    {
+      "id": "TRK-MINIAPP-0088",
+      "title": "**1. Yes, authentication and authorization belong in Miniapp's foundation**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0086",
+      "scope": "Miniapp is evolving beyond a Go library that executes business logic. It is becoming a business logic and execution layer accessible through multiple interfaces:",
+      "source_ref": "miniapp:docs/roadmap_security.md#L13"
+    },
+    {
+      "id": "TRK-MINIAPP-0089",
+      "title": "**2. Separate four concepts that are easy to conflate**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0086",
+      "scope": "I would make these explicit in the architecture.",
+      "source_ref": "miniapp:docs/roadmap_security.md#L30"
+    },
+    {
+      "id": "TRK-MINIAPP-0090",
+      "title": "**3. A unified Miniapp security architecture**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0086",
+      "scope": "I recommend the following architecture.",
+      "source_ref": "miniapp:docs/roadmap_security.md#L47"
+    },
+    {
+      "id": "TRK-MINIAPP-0091",
+      "title": "**4. AI agents deserve special treatment**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0086",
+      "scope": "I agree with your concern about rogue agents, but I would avoid treating an AI agent as inherently trusted or inherently untrusted.",
+      "source_ref": "miniapp:docs/roadmap_security.md#L109"
+    },
+    {
+      "id": "TRK-MINIAPP-0092",
+      "title": "**5. Do not build an entire IAM platform**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0086",
+      "scope": "This is where I would actively control complexity.",
+      "source_ref": "miniapp:docs/roadmap_security.md#L151"
+    },
+    {
+      "id": "TRK-MINIAPP-0093",
+      "title": "**6. How this affects the execution classes**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0086",
+      "scope": "Security must follow execution, not merely the original request.",
+      "source_ref": "miniapp:docs/roadmap_security.md#L178"
+    },
+    {
+      "id": "TRK-MINIAPP-0094",
+      "title": "**7. Revised roadmap priorities**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0086",
+      "scope": "I recommend that Miniapp now have three foundational cross-cutting contracts:",
+      "source_ref": "miniapp:docs/roadmap_security.md#L193"
+    },
+    {
+      "id": "TRK-MINIAPP-0095",
+      "title": "**My conclusion**",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0086",
+      "scope": "I would make this a governing Miniapp principle:",
+      "source_ref": "miniapp:docs/roadmap_security.md#L224"
+    },
+    {
+      "id": "TRK-MINIAPP-0096",
+      "title": "Miniapp Foundational Roadmap",
+      "kind": "section",
+      "children": [
+        "TRK-MINIAPP-0097",
+        "TRK-MINIAPP-0098",
+        "TRK-MINIAPP-0099",
+        "TRK-MINIAPP-0100",
+        "TRK-MINIAPP-0101",
+        "TRK-MINIAPP-0102"
+      ],
+      "scope": "Status: PROPOSED architecture (Prompt32 §§9, 11). Nothing in this document claims existing implementation unless tagged [Existing]. Tags: [Existing] / [Partial] / [Documented] / [Proposed] (legend in `foundational-architecture.md`).",
+      "source_ref": "miniapp:docs/architecture/foundational-roadmap.md#L1"
+    },
+    {
+      "id": "TRK-MINIAPP-0097",
+      "title": "1. Sequencing (per §11, with gates)",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0096",
+      "scope": "Relation to plan4.2: this program inserts foundational milestones *ahead of* Class B/C implementation (plan4.2 Phase 3) and the first real write (Phase 4). Plan4.2 phases and gates keep their meaning; G2–G4 gain conformance criteria from this package. No plan4.2 gate is weakened or skipped.",
+      "source_ref": "miniapp:docs/architecture/foundational-roadmap.md#L19"
+    },
+    {
+      "id": "TRK-MINIAPP-0098",
+      "title": "2. Independently testable milestones",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0096",
+      "scope": "demo keys retired; redaction suite green.",
+      "source_ref": "miniapp:docs/architecture/foundational-roadmap.md#L46"
+    },
+    {
+      "id": "TRK-MINIAPP-0099",
+      "title": "3. Residuals carried (explicit, none dropped)",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0096",
+      "scope": "P31-001 is carried as open test work: architecture documentation does not resolve it, and no §11 stage claims it closed without the two legs landing and passing.",
+      "source_ref": "miniapp:docs/architecture/foundational-roadmap.md#L72"
+    },
+    {
+      "id": "TRK-MINIAPP-0100",
+      "title": "4. Consolidated owner-decision register",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0096",
+      "scope": "Pre-F-0 (needed to approve with confidence): package review itself; confirm the S/O/DX-D question set is complete.",
+      "source_ref": "miniapp:docs/architecture/foundational-roadmap.md#L90"
+    },
+    {
+      "id": "TRK-MINIAPP-0101",
+      "title": "5. Risks",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0096",
+      "scope": "pressure → suites gate the work orders (F-4 before F-5/F-6, non-negotiable).",
+      "source_ref": "miniapp:docs/architecture/foundational-roadmap.md#L106"
+    },
+    {
+      "id": "TRK-MINIAPP-0102",
+      "title": "6. Program acceptance criteria",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-0096",
+      "scope": "1. All F-0–F-8 exit proofs recorded with F19 evidence (test, revision, environment, command, result, date). 2. Every S/O/DX acceptance criterion maps to passing conformance rows (matrix §2–§3). 3. Existing suites (X/C/M/P28/P28.1/P30) green unmodified at every stage. 4. §9 invariants (C1–C7 incl. separate authorization transaction, global lock order, stable BusinessOpID + bounded recovery, atomic transitions + attempt fencing, Settle boundary, M5/P24-008 activation, staleness) hold at every stage — re-audited, not assumed. 5. All §3 residuals closed or explicitly re-carried with owner sign-off; nothing silently dropped. 6. The demo proves the doctrine: business logic only, framework owns the rest, under the full adversarial matrix.",
+      "source_ref": "miniapp:docs/architecture/foundational-roadmap.md#L123"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+.tracker/
+webui/node_modules/
+*.log
+/tracker

@@ -1,0 +1,1050 @@
+{
+  "id": "asm-tracker-20261129-040719",
+  "project": "tracker",
+  "baseline": "v1",
+  "created_at": "2026-11-29T04:07:19.88022637Z",
+  "items": [
+    {
+      "item_id": "TRK-TRACKER-0001",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.223753413Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-TRACKER-0002",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.223753413Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-TRACKER-0003",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.223753413Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-TRACKER-0004",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.223753413Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-TRACKER-0005",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.223753413Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-TRACKER-0006",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.223753413Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-TRACKER-0007",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.223753413Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-TRACKER-0008",
+      "status": "verified",
+      "planned_at": "2026-11-29T03:23:00.223753413Z",
+      "implemented_at": "2026-11-29T03:26:36.647444031Z",
+      "verified_at": "2026-11-29T03:26:36.65356248Z",
+      "evidence": [
+        "observed:tracker:cmd/tracker/agent.go",
+        "observed:tracker:internal/http/http.go",
+        "observed:tracker:internal/mcp/mcp.go",
+        "report:ses-20261129-5257b943-001",
+        "report:ses-20261129-5257b943-002",
+        "report:ses-20261129-5257b943-003",
+        "report:ses-20261129-5257b943-004",
+        "report:ses-20261129-5257b943-005"
+      ]
+    },
+    {
+      "item_id": "TRK-TRACKER-0009",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.223753413Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-TRACKER-0010",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.223753413Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-TRACKER-0011",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.223753413Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-TRACKER-0012",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.223753413Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-TRACKER-0013",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.223753413Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-TRACKER-0014",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.223753413Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-TRACKER-0015",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.223753413Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-TRACKER-0016",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.223753413Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-TRACKER-0017",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.223753413Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-TRACKER-0018",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.223753413Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-TRACKER-0019",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.223753413Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    }
+  ],
+  "unmapped_changes": [
+    "tracker:.gitignore",
+    "tracker:DEV.md",
+    "tracker:README.md",
+    "tracker:cmd/tracker/assess.go",
+    "tracker:cmd/tracker/evidence.go",
+    "tracker:cmd/tracker/main.go",
+    "tracker:cmd/tracker/print.go",
+    "tracker:cmd/tracker/probe.go",
+    "tracker:cmd/tracker/release.go",
+    "tracker:cmd/tracker/roadmap.go",
+    "tracker:cmd/tracker/serve.go",
+    "tracker:cmd/tracker/sprite.go",
+    "tracker:go.mod",
+    "tracker:go.sum",
+    "tracker:internal/domain/types.go",
+    "tracker:internal/exec/exec.go",
+    "tracker:internal/exec/exec_test.go",
+    "tracker:internal/exec/isolate.go",
+    "tracker:internal/exec/isolate_test.go",
+    "tracker:internal/git/git.go",
+    "tracker:internal/git/git_test.go",
+    "tracker:internal/http/http_test.go",
+    "tracker:internal/mcp/mcp_test.go",
+    "tracker:internal/miniapp/miniapp.go",
+    "tracker:internal/miniapp/miniapp_test.go",
+    "tracker:internal/policy/policy.go",
+    "tracker:internal/policy/policy_test.go",
+    "tracker:internal/probe/probe.go",
+    "tracker:internal/probe/probe_test.go",
+    "tracker:internal/reconcile/reconcile.go",
+    "tracker:internal/reconcile/reconcile_test.go",
+    "tracker:internal/roadmaps/roadmaps.go",
+    "tracker:internal/roadmaps/roadmaps_test.go",
+    "tracker:internal/service/assess.go",
+    "tracker:internal/service/assess_test.go",
+    "tracker:internal/service/baseline.go",
+    "tracker:internal/service/baseline_test.go",
+    "tracker:internal/service/browse.go",
+    "tracker:internal/service/browse_test.go",
+    "tracker:internal/service/bundle.go",
+    "tracker:internal/service/context.go",
+    "tracker:internal/service/context_test.go",
+    "tracker:internal/service/evidence.go",
+    "tracker:internal/service/evidence_test.go",
+    "tracker:internal/service/helpers_test.go",
+    "tracker:internal/service/probe.go",
+    "tracker:internal/service/probe_test.go",
+    "tracker:internal/service/release.go",
+    "tracker:internal/service/release_test.go",
+    "tracker:internal/service/service.go",
+    "tracker:internal/service/service_test.go",
+    "tracker:internal/service/session.go",
+    "tracker:internal/service/session_test.go",
+    "tracker:internal/sprite/fly.go",
+    "tracker:internal/sprite/sprite.go",
+    "tracker:internal/sprite/sprite_test.go",
+    "tracker:internal/store/store.go",
+    "tracker:internal/store/store_test.go",
+    "tracker:internal/web/dist/assets/index-D7lqBu1b.js",
+    "tracker:internal/web/dist/assets/index-kplfAyHP.css",
+    "tracker:internal/web/dist/index.html",
+    "tracker:internal/web/web.go",
+    "tracker:miniapp.json",
+    "tracker:plans/assessments/miniapp-studio/asm-miniapp-studio-20261129-032703.json",
+    "tracker:plans/assessments/miniapp/asm-miniapp-20261129-032651.json",
+    "tracker:plans/assessments/tracker/asm-tracker-20261129-032644.json",
+    "tracker:plans/assessments/tracker/asm-tracker-20261129-040652.json",
+    "tracker:plans/baselines/miniapp-studio/v1.json",
+    "tracker:plans/baselines/miniapp/v1.json",
+    "tracker:plans/baselines/tracker/v1.json",
+    "tracker:plans/decisions.md",
+    "tracker:plans/execution/e2e-transcript.md",
+    "tracker:plans/execution/final_result.md",
+    "tracker:plans/execution/impl_plan.md",
+    "tracker:plans/plan.md",
+    "tracker:plans/plan2.md",
+    "tracker:plans/plan2_review.md",
+    "tracker:plans/plan3.md",
+    "tracker:plans/plan3_review.md",
+    "tracker:plans/plan4.1.md",
+    "tracker:plans/plan4.1_review.md",
+    "tracker:plans/plan4.md",
+    "tracker:plans/plan4_review.md",
+    "tracker:plans/poc-scope.md",
+    "tracker:plans/policy/v1.0.0.md",
+    "tracker:plans/projects/miniapp-studio.json",
+    "tracker:plans/projects/miniapp.json",
+    "tracker:plans/projects/tracker.json",
+    "tracker:plans/prompt.md",
+    "tracker:plans/prompt_plan.md",
+    "tracker:plans/prompt_plan_review.md",
+    "tracker:plans/prompts/prm-d15d5cb5390a.json",
+    "tracker:plans/prompts/prm-d15d5cb5390a.md",
+    "tracker:plans/records/baseline-20261129.md",
+    "tracker:plans/records/release-20261129-032800.json",
+    "tracker:plans/records/release-20261129-034857.json",
+    "tracker:plans/records/release-20261129-040211.json",
+    "tracker:plans/records/sprite-e2e-local.json",
+    "tracker:plans/sessions/ses-20261129-5257b943.json",
+    "tracker:plans/sessions/ses-20261129-5257b943.reports.jsonl",
+    "tracker:plans/sessions/ses-20261129-8ea38b8c.json",
+    "tracker:plans/sessions/ses-20261129-8ea38b8c.reports.jsonl",
+    "tracker:plans/sessions/ses-20261129-db207de7.json",
+    "tracker:plans/sessions/ses-20261129-db207de7.reports.jsonl",
+    "tracker:plans/tracker.png",
+    "tracker:tracker-release.json",
+    "tracker:webui/package-lock.json",
+    "tracker:webui/package.json",
+    "tracker:webui/src/app.jsx",
+    "tracker:webui/src/index.html",
+    "tracker:webui/src/main.js",
+    "tracker:webui/src/store.js",
+    "tracker:webui/src/styles.css",
+    "tracker:webui/src/views.jsx",
+    "tracker:webui/vite.config.js"
+  ],
+  "evidence": [
+    {
+      "kind": "git-state",
+      "repo": "tracker",
+      "ref": "main@",
+      "observed_at": "2026-11-29T04:07:19.886027741Z",
+      "detail": "clean=false note=head: git rev-parse HEAD: exit status 128"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": ".gitignore",
+      "observed_at": "2026-11-29T04:07:19.891144518Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "DEV.md",
+      "observed_at": "2026-11-29T04:07:19.891149387Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "README.md",
+      "observed_at": "2026-11-29T04:07:19.891149707Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "cmd/tracker/agent.go",
+      "observed_at": "2026-11-29T04:07:19.891149768Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "cmd/tracker/assess.go",
+      "observed_at": "2026-11-29T04:07:19.891150038Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "cmd/tracker/evidence.go",
+      "observed_at": "2026-11-29T04:07:19.891150098Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "cmd/tracker/main.go",
+      "observed_at": "2026-11-29T04:07:19.891150158Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "cmd/tracker/print.go",
+      "observed_at": "2026-11-29T04:07:19.891150218Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "cmd/tracker/probe.go",
+      "observed_at": "2026-11-29T04:07:19.891150268Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "cmd/tracker/release.go",
+      "observed_at": "2026-11-29T04:07:19.891150559Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "cmd/tracker/roadmap.go",
+      "observed_at": "2026-11-29T04:07:19.891150609Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "cmd/tracker/serve.go",
+      "observed_at": "2026-11-29T04:07:19.891150669Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "cmd/tracker/sprite.go",
+      "observed_at": "2026-11-29T04:07:19.891150729Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "go.mod",
+      "observed_at": "2026-11-29T04:07:19.891150789Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "go.sum",
+      "observed_at": "2026-11-29T04:07:19.89115085Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/domain/types.go",
+      "observed_at": "2026-11-29T04:07:19.89115091Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/exec/exec.go",
+      "observed_at": "2026-11-29T04:07:19.89115097Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/exec/exec_test.go",
+      "observed_at": "2026-11-29T04:07:19.89115103Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/exec/isolate.go",
+      "observed_at": "2026-11-29T04:07:19.891160768Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/exec/isolate_test.go",
+      "observed_at": "2026-11-29T04:07:19.891160828Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/git/git.go",
+      "observed_at": "2026-11-29T04:07:19.891160888Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/git/git_test.go",
+      "observed_at": "2026-11-29T04:07:19.891160948Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/http/http.go",
+      "observed_at": "2026-11-29T04:07:19.891160998Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/http/http_test.go",
+      "observed_at": "2026-11-29T04:07:19.891161059Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/mcp/mcp.go",
+      "observed_at": "2026-11-29T04:07:19.891161119Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/mcp/mcp_test.go",
+      "observed_at": "2026-11-29T04:07:19.891161179Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/miniapp/miniapp.go",
+      "observed_at": "2026-11-29T04:07:19.891161239Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/miniapp/miniapp_test.go",
+      "observed_at": "2026-11-29T04:07:19.891161299Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/policy/policy.go",
+      "observed_at": "2026-11-29T04:07:19.891161359Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/policy/policy_test.go",
+      "observed_at": "2026-11-29T04:07:19.891161419Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/probe/probe.go",
+      "observed_at": "2026-11-29T04:07:19.891161479Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/probe/probe_test.go",
+      "observed_at": "2026-11-29T04:07:19.891161539Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/reconcile/reconcile.go",
+      "observed_at": "2026-11-29T04:07:19.8911616Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/reconcile/reconcile_test.go",
+      "observed_at": "2026-11-29T04:07:19.89116166Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/roadmaps/roadmaps.go",
+      "observed_at": "2026-11-29T04:07:19.89116172Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/roadmaps/roadmaps_test.go",
+      "observed_at": "2026-11-29T04:07:19.89116177Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/service/assess.go",
+      "observed_at": "2026-11-29T04:07:19.891170757Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/service/assess_test.go",
+      "observed_at": "2026-11-29T04:07:19.891170817Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/service/baseline.go",
+      "observed_at": "2026-11-29T04:07:19.891170867Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/service/baseline_test.go",
+      "observed_at": "2026-11-29T04:07:19.891170927Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/service/browse.go",
+      "observed_at": "2026-11-29T04:07:19.891170987Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/service/browse_test.go",
+      "observed_at": "2026-11-29T04:07:19.891171047Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/service/bundle.go",
+      "observed_at": "2026-11-29T04:07:19.891171107Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/service/context.go",
+      "observed_at": "2026-11-29T04:07:19.891171167Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/service/context_test.go",
+      "observed_at": "2026-11-29T04:07:19.891171227Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/service/evidence.go",
+      "observed_at": "2026-11-29T04:07:19.891171288Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/service/evidence_test.go",
+      "observed_at": "2026-11-29T04:07:19.891171348Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/service/helpers_test.go",
+      "observed_at": "2026-11-29T04:07:19.891171408Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/service/probe.go",
+      "observed_at": "2026-11-29T04:07:19.891171468Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/service/probe_test.go",
+      "observed_at": "2026-11-29T04:07:19.891171528Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/service/release.go",
+      "observed_at": "2026-11-29T04:07:19.891171588Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/service/release_test.go",
+      "observed_at": "2026-11-29T04:07:19.891171648Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/service/service.go",
+      "observed_at": "2026-11-29T04:07:19.891171698Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/service/service_test.go",
+      "observed_at": "2026-11-29T04:07:19.891171778Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/service/session.go",
+      "observed_at": "2026-11-29T04:07:19.891171839Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/service/session_test.go",
+      "observed_at": "2026-11-29T04:07:19.891171899Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/sprite/fly.go",
+      "observed_at": "2026-11-29T04:07:19.891171959Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/sprite/sprite.go",
+      "observed_at": "2026-11-29T04:07:19.891172019Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/sprite/sprite_test.go",
+      "observed_at": "2026-11-29T04:07:19.891172079Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/store/store.go",
+      "observed_at": "2026-11-29T04:07:19.891172139Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/store/store_test.go",
+      "observed_at": "2026-11-29T04:07:19.891172199Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/web/dist/assets/index-D7lqBu1b.js",
+      "observed_at": "2026-11-29T04:07:19.891172259Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/web/dist/assets/index-kplfAyHP.css",
+      "observed_at": "2026-11-29T04:07:19.891172309Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/web/dist/index.html",
+      "observed_at": "2026-11-29T04:07:19.89117237Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "internal/web/web.go",
+      "observed_at": "2026-11-29T04:07:19.89117243Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "miniapp.json",
+      "observed_at": "2026-11-29T04:07:19.89117249Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/assessments/miniapp-studio/asm-miniapp-studio-20261129-032703.json",
+      "observed_at": "2026-11-29T04:07:19.89117255Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/assessments/miniapp/asm-miniapp-20261129-032651.json",
+      "observed_at": "2026-11-29T04:07:19.89117261Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/assessments/tracker/asm-tracker-20261129-032644.json",
+      "observed_at": "2026-11-29T04:07:19.89117267Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/assessments/tracker/asm-tracker-20261129-040652.json",
+      "observed_at": "2026-11-29T04:07:19.89117273Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/baselines/miniapp-studio/v1.json",
+      "observed_at": "2026-11-29T04:07:19.89117279Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/baselines/miniapp/v1.json",
+      "observed_at": "2026-11-29T04:07:19.89117285Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/baselines/tracker/v1.json",
+      "observed_at": "2026-11-29T04:07:19.891172911Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/decisions.md",
+      "observed_at": "2026-11-29T04:07:19.891178681Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/execution/e2e-transcript.md",
+      "observed_at": "2026-11-29T04:07:19.891178741Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/execution/final_result.md",
+      "observed_at": "2026-11-29T04:07:19.891178802Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/execution/impl_plan.md",
+      "observed_at": "2026-11-29T04:07:19.891178862Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/plan.md",
+      "observed_at": "2026-11-29T04:07:19.891178922Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/plan2.md",
+      "observed_at": "2026-11-29T04:07:19.891178982Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/plan2_review.md",
+      "observed_at": "2026-11-29T04:07:19.891179032Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/plan3.md",
+      "observed_at": "2026-11-29T04:07:19.891179092Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/plan3_review.md",
+      "observed_at": "2026-11-29T04:07:19.891179152Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/plan4.1.md",
+      "observed_at": "2026-11-29T04:07:19.891179212Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/plan4.1_review.md",
+      "observed_at": "2026-11-29T04:07:19.891179272Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/plan4.md",
+      "observed_at": "2026-11-29T04:07:19.891179333Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/plan4_review.md",
+      "observed_at": "2026-11-29T04:07:19.891179393Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/poc-scope.md",
+      "observed_at": "2026-11-29T04:07:19.891179453Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/policy/v1.0.0.md",
+      "observed_at": "2026-11-29T04:07:19.891179513Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/projects/miniapp-studio.json",
+      "observed_at": "2026-11-29T04:07:19.891179573Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/projects/miniapp.json",
+      "observed_at": "2026-11-29T04:07:19.891179633Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/projects/tracker.json",
+      "observed_at": "2026-11-29T04:07:19.891179693Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/prompt.md",
+      "observed_at": "2026-11-29T04:07:19.891179753Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/prompt_plan.md",
+      "observed_at": "2026-11-29T04:07:19.891179813Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/prompt_plan_review.md",
+      "observed_at": "2026-11-29T04:07:19.891179864Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/prompts/prm-d15d5cb5390a.json",
+      "observed_at": "2026-11-29T04:07:19.891179924Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/prompts/prm-d15d5cb5390a.md",
+      "observed_at": "2026-11-29T04:07:19.891179984Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/records/baseline-20261129.md",
+      "observed_at": "2026-11-29T04:07:19.891180044Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/records/release-20261129-032800.json",
+      "observed_at": "2026-11-29T04:07:19.891180104Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/records/release-20261129-034857.json",
+      "observed_at": "2026-11-29T04:07:19.891180164Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/records/release-20261129-040211.json",
+      "observed_at": "2026-11-29T04:07:19.891180224Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/records/sprite-e2e-local.json",
+      "observed_at": "2026-11-29T04:07:19.891180284Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/sessions/ses-20261129-5257b943.json",
+      "observed_at": "2026-11-29T04:07:19.891180344Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/sessions/ses-20261129-5257b943.reports.jsonl",
+      "observed_at": "2026-11-29T04:07:19.891180405Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/sessions/ses-20261129-8ea38b8c.json",
+      "observed_at": "2026-11-29T04:07:19.891180465Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/sessions/ses-20261129-8ea38b8c.reports.jsonl",
+      "observed_at": "2026-11-29T04:07:19.891180525Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/sessions/ses-20261129-db207de7.json",
+      "observed_at": "2026-11-29T04:07:19.891180575Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/sessions/ses-20261129-db207de7.reports.jsonl",
+      "observed_at": "2026-11-29T04:07:19.891180635Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "plans/tracker.png",
+      "observed_at": "2026-11-29T04:07:19.891180695Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "tracker-release.json",
+      "observed_at": "2026-11-29T04:07:19.891180755Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "webui/package-lock.json",
+      "observed_at": "2026-11-29T04:07:19.891182739Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "webui/package.json",
+      "observed_at": "2026-11-29T04:07:19.891182799Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "webui/src/app.jsx",
+      "observed_at": "2026-11-29T04:07:19.891182859Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "webui/src/index.html",
+      "observed_at": "2026-11-29T04:07:19.891182919Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "webui/src/main.js",
+      "observed_at": "2026-11-29T04:07:19.891182979Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "webui/src/store.js",
+      "observed_at": "2026-11-29T04:07:19.891183039Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "webui/src/styles.css",
+      "observed_at": "2026-11-29T04:07:19.89118309Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "webui/src/views.jsx",
+      "observed_at": "2026-11-29T04:07:19.89118315Z"
+    },
+    {
+      "kind": "changed-file",
+      "repo": "tracker",
+      "ref": "webui/vite.config.js",
+      "observed_at": "2026-11-29T04:07:19.89118321Z"
+    },
+    {
+      "kind": "test-run",
+      "ref": "go vet ./...",
+      "observed_at": "2026-11-29T04:07:19.88022637Z",
+      "detail": "exit=1 truncated=false isolated=true source_changed=false",
+      "exec": {
+        "command": [
+          "go",
+          "vet",
+          "./..."
+        ],
+        "workdir": "/tmp/tracker-exec-2728580535",
+        "binary_sha256": "sha256:5f5eb6d0b2fb6aa0bb5d5f8c5f1c944e0de955c925f0111af92a9d8f79680b5b",
+        "started_at": "2026-11-29T04:07:20.016496349Z",
+        "exit_code": 1,
+        "output_sha256": "sha256:ce6b0a26cb23b4bf677b7892700e12554aa41b5ac4e6a91baa8a5218852088cc",
+        "output": "internal/miniapp/miniapp.go:14:2: github.com/PithomLabs/miniapp@v0.0.0-00010101000000-000000000000: replacement directory ../miniapp does not exist\ninternal/miniapp/miniapp.go:15:2: github.com/PithomLabs/miniapp@v0.0.0-00010101000000-000000000000: replacement directory ../miniapp does not exist\n",
+        "truncated": false,
+        "isolated": true,
+        "source": "/home/chaschel/Documents/go/tracker",
+        "source_changed": false
+      }
+    },
+    {
+      "kind": "test-run",
+      "ref": "go test -count=1 ./...",
+      "observed_at": "2026-11-29T04:07:19.88022637Z",
+      "detail": "exit=1 truncated=false isolated=true source_changed=false",
+      "exec": {
+        "command": [
+          "go",
+          "test",
+          "-count=1",
+          "./..."
+        ],
+        "workdir": "/tmp/tracker-exec-2728580535",
+        "binary_sha256": "sha256:5f5eb6d0b2fb6aa0bb5d5f8c5f1c944e0de955c925f0111af92a9d8f79680b5b",
+        "started_at": "2026-11-29T04:07:20.104610631Z",
+        "exit_code": 1,
+        "output_sha256": "sha256:038fc886d3e6c0b7fbf63b2612ba8da56fc7a7e56abd95219bb4632b9d16b5a4",
+        "output": "# github.com/PithomLabs/tracker/internal/miniapp\ninternal/miniapp/miniapp.go:14:2: github.com/PithomLabs/miniapp@v0.0.0-00010101000000-000000000000: replacement directory ../miniapp does not exist\n# github.com/PithomLabs/tracker/internal/miniapp\ninternal/miniapp/miniapp.go:15:2: github.com/PithomLabs/miniapp@v0.0.0-00010101000000-000000000000: replacement directory ../miniapp does not exist\nFAIL\tgithub.com/PithomLabs/tracker/internal/miniapp [setup failed]\n?   \tgithub.com/PithomLabs/tracker/cmd/tracker\t[no test files]\n?   \tgithub.com/PithomLabs/tracker/internal/domain\t[no test files]\n--- FAIL: TestReplaceLinks (0.00s)\n    isolate_test.go:97: sibling replace not linked: lstat /tmp/sib: no such file or directory\nFAIL\nFAIL\tgithub.com/PithomLabs/tracker/internal/exec\t0.187s\nok  \tgithub.com/PithomLabs/tracker/internal/git\t0.029s\nok  \tgithub.com/PithomLabs/tracker/internal/http\t0.094s\nok  \tgithub.com/PithomLabs/tracker/internal/mcp\t0.044s\nok  \tgithub.com/PithomLabs/tracker/internal/policy\t0.003s\nok  \tgithub.com/PithomLabs/tracker/internal/probe\t0.027s\nok  \tgithub.com/PithomLabs/tracker/internal/reconcile\t0.003s\nok  \tgithub.com/PithomLabs/tracker/internal/roadmaps\t0.004s\nok  \tgithub.com/PithomLabs/tracker/internal/service\t0.217s\nok  \tgithub.com/PithomLabs/tracker/internal/sprite\t0.009s\nok  \tgithub.com/PithomLabs/tracker/internal/store\t0.006s\n?   \tgithub.com/PithomLabs/tracker/internal/web\t[no test files]\nFAIL\n",
+        "truncated": false,
+        "isolated": true,
+        "source": "/home/chaschel/Documents/go/tracker",
+        "source_changed": false
+      }
+    }
+  ]
+}

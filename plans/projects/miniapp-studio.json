@@ -1,0 +1,39 @@
+{
+  "name": "miniapp-studio",
+  "repos": [
+    {
+      "name": "miniapp-studio",
+      "path": "/home/chaschel/Documents/go/miniapp-studio",
+      "remote": "https://github.com/PithomLabs/miniapp-studio"
+    }
+  ],
+  "roadmap_sources": [
+    {
+      "path": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md",
+      "kind": "markdown"
+    }
+  ],
+  "test_commands": [
+    {
+      "name": "vet",
+      "argv": [
+        "go",
+        "vet",
+        "./..."
+      ],
+      "workdir": ""
+    },
+    {
+      "name": "test-short",
+      "argv": [
+        "go",
+        "test",
+        "-short",
+        "-count=1",
+        "./..."
+      ],
+      "workdir": ""
+    }
+  ],
+  "policy_version": "v1.0.0"
+}

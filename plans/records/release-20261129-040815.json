@@ -1,0 +1,14 @@
+{
+  "binding": {
+    "miniapp": "pithom.tracker@0.2.0",
+    "envelope": {
+      "manifest": "sha256:ecc125734059a5ad6cca2c2d044baf33955cdbff44d1120169c7c5b10c08e062",
+      "implementation": "tracker-adapter-0.1.0",
+      "build": "tracker-20261129-a61cfc911b77",
+      "source_revision": "uncommitted",
+      "artifact": "sha256:a61cfc911b770a7a8735a4750c7619e9fc4dbf118c3e712789810896b82917ee"
+    },
+    "webDist": "sha256:43bb744e1572aac8c7c2814a00ae2b86ff98afb4517e911400ad549589505695"
+  },
+  "written_at": "2026-11-29T04:08:15.173421596Z"
+}

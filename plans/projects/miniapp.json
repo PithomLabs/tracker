@@ -1,0 +1,24 @@
+{
+  "name": "miniapp",
+  "repos": [
+    {
+      "name": "miniapp",
+      "path": "/home/chaschel/Documents/go/miniapp",
+      "remote": "https://github.com/PithomLabs/miniapp"
+    }
+  ],
+  "roadmap_sources": [
+    {"path": "docs/roadmap.md", "kind": "markdown"},
+    {"path": "docs/roadmap3.md", "kind": "markdown"},
+    {"path": "docs/roadmap_classd.md", "kind": "markdown"},
+    {"path": "docs/roadmap_dx.md", "kind": "markdown"},
+    {"path": "docs/roadmap_observability.md", "kind": "markdown"},
+    {"path": "docs/roadmap_security.md", "kind": "markdown"},
+    {"path": "docs/architecture/foundational-roadmap.md", "kind": "markdown"}
+  ],
+  "test_commands": [
+    {"name": "vet", "argv": ["go", "vet", "./..."], "workdir": ""},
+    {"name": "test-short", "argv": ["go", "test", "-short", "-count=1", "./..."], "workdir": ""}
+  ],
+  "policy_version": "v1.0.0"
+}

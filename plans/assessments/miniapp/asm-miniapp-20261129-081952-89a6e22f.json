@@ -1,0 +1,894 @@
+{
+  "id": "asm-miniapp-20261129-081952-89a6e22f",
+  "project": "miniapp",
+  "baseline": "v1",
+  "created_at": "2026-11-29T08:19:52.165388486Z",
+  "items": [
+    {
+      "item_id": "TRK-MINIAPP-0001",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0002",
+      "status": "in-progress",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "evidence": [
+        "report:ses-20261129-db207de7-001",
+        "report:ses-20261129-db207de7-002"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0003",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0004",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0005",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0006",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0007",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0008",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0009",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0010",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0011",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0012",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0013",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0014",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0015",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0016",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0017",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0018",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0019",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0020",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0021",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0022",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0023",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0024",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0025",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0026",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0027",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0028",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0029",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0030",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0031",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0032",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0033",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0034",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0035",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0036",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0037",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0038",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0039",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0040",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0041",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0042",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0043",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0044",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0045",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0046",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0047",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0048",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0049",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0050",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0051",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0052",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0053",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0054",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0055",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0056",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0057",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0058",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0059",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0060",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0061",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0062",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0063",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0064",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0065",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0066",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0067",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0068",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0069",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0070",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0071",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0072",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0073",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0074",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0075",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0076",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0077",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0078",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0079",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0080",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0081",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0082",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0083",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0084",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0085",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0086",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0087",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0088",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0089",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0090",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0091",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0092",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0093",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0094",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0095",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0096",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0097",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0098",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0099",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0100",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0101",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-0102",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.189701726Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "git-state",
+      "repo": "miniapp",
+      "ref": "main@f5525f7674ae29f17f973808ed32833cfa838c42",
+      "observed_at": "2026-11-29T08:19:52.174532754Z",
+      "detail": "clean=true note="
+    },
+    {
+      "kind": "test-run",
+      "ref": "go vet ./...",
+      "observed_at": "2026-11-29T08:19:52.165388486Z",
+      "detail": "exit=0 truncated=false isolated=true source_changed=false",
+      "exec": {
+        "name": "vet",
+        "command": [
+          "go",
+          "vet",
+          "./..."
+        ],
+        "workdir": "/tmp/tracker-exec-1486018246",
+        "binary_sha256": "sha256:5f5eb6d0b2fb6aa0bb5d5f8c5f1c944e0de955c925f0111af92a9d8f79680b5b",
+        "started_at": "2026-11-29T08:19:52.401946547Z",
+        "exit_code": 0,
+        "output_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "output": "",
+        "truncated": false,
+        "isolated": true,
+        "source": "/home/chaschel/Documents/go/miniapp",
+        "source_changed": false,
+        "worktree_digest": "sha256:ab2b9dc926c5896ccb40b975c7b203572ab98ea707a1e180c663a2f67c15e6d1",
+        "heads": {
+          "miniapp": "f5525f7674ae29f17f973808ed32833cfa838c42"
+        },
+        "executor": "tracker-assess"
+      }
+    },
+    {
+      "kind": "test-run",
+      "ref": "go test -short -count=1 ./...",
+      "observed_at": "2026-11-29T08:19:52.165388486Z",
+      "detail": "exit=0 truncated=false isolated=true source_changed=false",
+      "exec": {
+        "name": "test-short",
+        "command": [
+          "go",
+          "test",
+          "-short",
+          "-count=1",
+          "./..."
+        ],
+        "workdir": "/tmp/tracker-exec-1486018246",
+        "binary_sha256": "sha256:5f5eb6d0b2fb6aa0bb5d5f8c5f1c944e0de955c925f0111af92a9d8f79680b5b",
+        "started_at": "2026-11-29T08:19:54.383261507Z",
+        "exit_code": 0,
+        "output_sha256": "sha256:768c838dc7c830023d1da24937aba771243874e7107e007774865f22ced0f328",
+        "output": "ok  \tgithub.com/PithomLabs/miniapp/analyzer/determinism\t2.505s\nok  \tgithub.com/PithomLabs/miniapp/approvals\t0.011s\nok  \tgithub.com/PithomLabs/miniapp/audit\t0.021s\nok  \tgithub.com/PithomLabs/miniapp/auth\t0.174s\n?   \tgithub.com/PithomLabs/miniapp/cmd/determinism-lint\t[no test files]\n?   \tgithub.com/PithomLabs/miniapp/cmd/miniapp\t[no test files]\n?   \tgithub.com/PithomLabs/miniapp/cmd/preflight\t[no test files]\nok  \tgithub.com/PithomLabs/miniapp/contract\t0.024s\n?   \tgithub.com/PithomLabs/miniapp/deploy\t[no test files]\nok  \tgithub.com/PithomLabs/miniapp/effects\t0.069s\n?   \tgithub.com/PithomLabs/miniapp/executor\t[no test files]\nok  \tgithub.com/PithomLabs/miniapp/executor/classa\t0.019s\nok  \tgithub.com/PithomLabs/miniapp/executor/dbos\t0.027s\nok  \tgithub.com/PithomLabs/miniapp/infra\t0.829s\nok  \tgithub.com/PithomLabs/miniapp/internal/config\t0.024s\nok  \tgithub.com/PithomLabs/miniapp/internal/store\t0.095s\nok  \tgithub.com/PithomLabs/miniapp/miniapps/crm-read\t0.034s\nok  \tgithub.com/PithomLabs/miniapp/preflight\t0.031s\nok  \tgithub.com/PithomLabs/miniapp/probe/classd\t0.034s\nok  \tgithub.com/PithomLabs/miniapp/registry\t0.025s\nok  \tgithub.com/PithomLabs/miniapp/runtime\t0.016s\n?   \tgithub.com/PithomLabs/miniapp/spikeharness/mcpstdio\t[no test files]\nok  \tgithub.com/PithomLabs/miniapp/spikes\t0.012s\nok  \tgithub.com/PithomLabs/miniapp/testkit\t2.413s\nok  \tgithub.com/PithomLabs/miniapp/testkit/fault\t0.003s\n?   \tgithub.com/PithomLabs/miniapp/testkit/faultwrap\t[no test files]\nok  \tgithub.com/PithomLabs/miniapp/testkit/mockcap\t0.006s\n?   \tgithub.com/PithomLabs/miniapp/testkit/stack\t[no test files]\nok  \tgithub.com/PithomLabs/miniapp/transport\t0.011s\nok  \tgithub.com/PithomLabs/miniapp/transport/cli\t1.518s\n?   \tgithub.com/PithomLabs/miniapp/transport/mcp\t[no test files]\n?   \tgithub.com/PithomLabs/miniapp/transport/rest\t[no test files]\n",
+        "truncated": false,
+        "isolated": true,
+        "source": "/home/chaschel/Documents/go/miniapp",
+        "source_changed": false,
+        "worktree_digest": "sha256:ab2b9dc926c5896ccb40b975c7b203572ab98ea707a1e180c663a2f67c15e6d1",
+        "heads": {
+          "miniapp": "f5525f7674ae29f17f973808ed32833cfa838c42"
+        },
+        "executor": "tracker-assess"
+      }
+    }
+  ]
+}

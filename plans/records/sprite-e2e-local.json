@@ -1,0 +1,37 @@
+{
+  "backend": "local",
+  "sprite": "e2e-local",
+  "started_at": "2026-11-29T03:27:30.144904848Z",
+  "ended_at": "2026-11-29T03:27:30.150690207Z",
+  "success": true,
+  "steps": [
+    {
+      "name": "provision",
+      "started_at": "2026-11-29T03:27:30.144905149Z",
+      "ended_at": "2026-11-29T03:27:30.144939604Z",
+      "ok": true,
+      "detail": "e2e-local"
+    },
+    {
+      "name": "transfer",
+      "started_at": "2026-11-29T03:27:30.144939935Z",
+      "ended_at": "2026-11-29T03:27:30.145041447Z",
+      "ok": true,
+      "detail": "2 files"
+    },
+    {
+      "name": "invoke",
+      "started_at": "2026-11-29T03:27:30.145041738Z",
+      "ended_at": "2026-11-29T03:27:30.150562465Z",
+      "ok": true,
+      "detail": "107 bytes out sha256:9b96707fa3b27a92737fea504eb426ebb616cb138e9ba830554a72cd5bced427"
+    },
+    {
+      "name": "retire",
+      "started_at": "2026-11-29T03:27:30.150563466Z",
+      "ended_at": "2026-11-29T03:27:30.150690097Z",
+      "ok": true,
+      "detail": "retired"
+    }
+  ]
+}

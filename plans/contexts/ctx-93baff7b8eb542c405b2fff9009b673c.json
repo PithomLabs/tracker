@@ -1,0 +1,27 @@
+{
+  "id": "ctx-93baff7b8eb542c405b2fff9009b673c",
+  "project": "miniapp-studio",
+  "task": "TRK-MINIAPP-STUDIO-0040",
+  "ledger_sequence": 83,
+  "governance_revision": 52,
+  "fingerprint": "sha256:bf5d71b5262810f078b50b87c513a7062fe6262ab76a08d3fd59817e220b5a70",
+  "taxonomy_version": "v1",
+  "roadmap_version": "v1",
+  "policy_version": "v1.0.0",
+  "baseline": "v1",
+  "assessment_id": "asm-miniapp-studio-20261129-032703.json",
+  "repos": [
+    {
+      "project": "miniapp-studio",
+      "repo": "miniapp-studio",
+      "path": "/home/chaschel/Documents/go/miniapp-studio",
+      "remote": "https://github.com/PithomLabs/miniapp-studio",
+      "branch": "main",
+      "head": "19cdea3d21c16a5a763b06f7273e1cf85d5627cf",
+      "clean": true,
+      "status_porcelain": "",
+      "inspected_at": "2026-11-29T08:57:58.648596953Z"
+    }
+  ],
+  "issued_at": "2026-11-29T08:57:58.664679687Z"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "pithom.tracker",
+  "version": "0.2.0",
+  "description": "Local-first engineering governance and observability: versioned prompts, independent evidence, deterministic assessment.",
+  "examples": ["assess a roadmap item from local evidence"],
+  "tools": [
+    {
+      "name": "tracker.get_context",
+      "description": "Fetch full task context: requirement, criteria, dependencies, repo state, scope.",
+      "class": "A",
+      "substrate": "go",
+      "inputSchema": {
+        "type": "object",
+        "properties": {"project": {"type": "string"}, "task": {"type": "string"}},
+        "required": ["project", "task"]
+      },
+      "outputSchema": {"type": "object"},
+      "trustModes": ["dry-run", "confirm", "autonomous"],
+      "idempotency": {"required": false},
+      "cancellable": false
+    },
+    {
+      "name": "tracker.get_prompt",
+      "description": "Fetch or assemble the task-specific prompt bound to a context snapshot.",
+      "class": "A",
+      "substrate": "go",
+      "inputSchema": {
+        "type": "object",
+        "properties": {"project": {"type": "string"}, "task": {"type": "string"}, "context": {"type": "string"}},
+        "required": ["project", "task", "context"]
+      },
+      "outputSchema": {"type": "object"},
+      "trustModes": ["dry-run", "confirm", "autonomous"],
+      "idempotency": {"required": false},
+      "cancellable": false
+    },
+    {
+      "name": "tracker.get_assessment",
+      "description": "Fetch the latest independent assessment for a project or task.",
+      "class": "A",
+      "substrate": "go",
+      "inputSchema": {
+        "type": "object",
+        "properties": {"project": {"type": "string"}, "task": {"type": "string"}},
+        "required": ["project"]
+      },
+      "outputSchema": {"type": "object"},
+      "trustModes": ["dry-run", "confirm", "autonomous"],
+      "idempotency": {"required": false},
+      "cancellable": false
+    },
+    {
+      "name": "tracker.assess_bundle",
+      "description": "Assess a self-contained data bundle with no local access (Sprite tool).",
+      "class": "A",
+      "substrate": "go",
+      "inputSchema": {
+        "type": "object",
+        "properties": {"bundle": {"type": "object"}},
+        "required": ["bundle"]
+      },
+      "outputSchema": {"type": "object"},
+      "trustModes": ["dry-run", "confirm", "autonomous"],
+      "idempotency": {"required": false},
+      "cancellable": false
+    }
+  ],
+  "deployment": {
+    "tools": {
+      "tracker.get_context": {
+        "placement": "local",
+        "profile": {"name": "local", "digest": "sha256:f22293c318e81a2f19324716ff6a15809508585f80c8a94e6bb7c3714617b56c"}
+      },
+      "tracker.get_prompt": {
+        "placement": "local",
+        "profile": {"name": "local", "digest": "sha256:f22293c318e81a2f19324716ff6a15809508585f80c8a94e6bb7c3714617b56c"}
+      },
+      "tracker.get_assessment": {
+        "placement": "local",
+        "profile": {"name": "local", "digest": "sha256:f22293c318e81a2f19324716ff6a15809508585f80c8a94e6bb7c3714617b56c"}
+      },
+      "tracker.assess_bundle": {
+        "placement": "sprite",
+        "profile": {"name": "sprite", "digest": "sha256:be9addfc89925d473c4d50738d22908321e366c2262a887de54eaf57fb41e3de"}
+      }
+    },
+    "promotion": {"reviewRequired": true}
+  },
+  "dependencies": {
+    "mcpSdk": "v1.8.0"
+  },
+  "compatibility": "0.2.0"
+}

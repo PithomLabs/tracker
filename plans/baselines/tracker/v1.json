@@ -1,0 +1,226 @@
+{
+  "project": "tracker",
+  "version": "v1",
+  "status": "proposed",
+  "created_at": "2026-11-29T03:23:00.223753413Z",
+  "repo_states": [
+    {
+      "project": "tracker",
+      "repo": "tracker",
+      "path": "/home/chaschel/Documents/go/tracker",
+      "remote": "",
+      "branch": "main",
+      "head": "",
+      "clean": false,
+      "status_porcelain": "",
+      "note": "head: git rev-parse HEAD: exit status 128",
+      "inspected_at": "2026-11-29T03:23:00.217637256Z"
+    }
+  ],
+  "sources": [
+    {
+      "path": "tracker:plans/plan4.md",
+      "sha256": "sha256:89ad6f9151b2103b4ef9ee9486baffa76f6dc430ebf6b533405996e4457c84b7"
+    }
+  ],
+  "items": [
+    {
+      "id": "TRK-TRACKER-0001",
+      "title": "Tracker — Implementation Roadmap v4 (Sprite lane + enforced isolation)",
+      "kind": "section",
+      "children": [
+        "TRK-TRACKER-0002",
+        "TRK-TRACKER-0003",
+        "TRK-TRACKER-0004",
+        "TRK-TRACKER-0005",
+        "TRK-TRACKER-0006",
+        "TRK-TRACKER-0007",
+        "TRK-TRACKER-0008",
+        "TRK-TRACKER-0009",
+        "TRK-TRACKER-0010",
+        "TRK-TRACKER-0011",
+        "TRK-TRACKER-0012",
+        "TRK-TRACKER-0013",
+        "TRK-TRACKER-0014",
+        "TRK-TRACKER-0015",
+        "TRK-TRACKER-0016",
+        "TRK-TRACKER-0017",
+        "TRK-TRACKER-0018",
+        "TRK-TRACKER-0019"
+      ],
+      "source_ref": "tracker:plans/plan4.md#L1",
+      "aliases": [
+        "v4"
+      ]
+    },
+    {
+      "id": "TRK-TRACKER-0002",
+      "title": "0. Amendment record (review response)",
+      "kind": "section",
+      "parent_id": "TRK-TRACKER-0001",
+      "scope": "Narrow amendment per the review instruction: all accepted v3 decisions are preserved (generic core, thin adapter, local-first persistence, `plans/` discipline, external `tracker-release.json`, Framework/Studio contract separation, CLI-canonical protocol, GEA dashboard, generic roadmap model, independent evidence, human-approved baselines). Only the two blockers change. The v3 local-target analysis stands with one correction in direction: D-X (local Studio deployment target) stays deferred, and Sprite readiness is restored as its own explicitly gated lane — not via a local target.",
+      "source_ref": "tracker:plans/plan4.md#L12"
+    },
+    {
+      "id": "TRK-TRACKER-0003",
+      "title": "1. Inspected baseline (what is true locally)",
+      "kind": "section",
+      "parent_id": "TRK-TRACKER-0001",
+      "scope": "Re-verified this revision: Studio `main` @ `19cdea3`, clean; Framework `main` @ `f5525f7`, clean; tracker still not a git repo (plans only, no `go.mod`, no code); no UR ratification (D-4 still OPEN). v1/v2/v3 findings stand, except v3's \"no provision, no cloud execution\" scope line, which C-1 narrows to the core (the Sprite lane is explicitly gated cloud). New findings:",
+      "source_ref": "tracker:plans/plan4.md#L49"
+    },
+    {
+      "id": "TRK-TRACKER-0004",
+      "title": "2. Product definition",
+      "kind": "section",
+      "parent_id": "TRK-TRACKER-0001",
+      "scope": "Unchanged from v3 (approved, incl. I-1–I-6), with the C-1 lane made explicit: Tracker is a generic, local-first engineering-governance service whose authoritative core (state, roadmaps, plans, prompts, assessments, evidence, repository observation, primary CLI/MCP/HTTP operation) runs locally — and whose POC additionally proves, in a separately gated lane, that Miniapp Studio can deploy the Tracker Miniapp to Fly Sprites. GEA stays the local dashboard framework; Miniapp stays the application framework.",
+      "source_ref": "tracker:plans/plan4.md#L86"
+    },
+    {
+      "id": "TRK-TRACKER-0005",
+      "title": "3. Scope and non-goals (C-1 lane added)",
+      "kind": "section",
+      "parent_id": "TRK-TRACKER-0001",
+      "scope": "In scope for the POC: everything in v3 (local discovery, generic import, versioned policy + persisted prompts, CLI-first protocol, evidence, reconciliation, GEA dashboard, thin Miniapp boundary, dogfooding) **plus the bounded Sprite lane (C-1)**: Sprite-compatible manifest profile + one data-bundle-only Sprite tool (build, no cloud); one gated demo through Studio's sprite lifecycle (provision → ready → single test invocation → retire) behind owner gate D-S.",
+      "source_ref": "tracker:plans/plan4.md#L96"
+    },
+    {
+      "id": "TRK-TRACKER-0006",
+      "title": "4. Architectural overview (C-1 lane added)",
+      "kind": "section",
+      "parent_id": "TRK-TRACKER-0001",
+      "scope": "Generic core + thin adapter (unchanged), plus a data-diagrammed Sprite lane:",
+      "source_ref": "tracker:plans/plan4.md#L114"
+    },
+    {
+      "id": "TRK-TRACKER-0007",
+      "title": "5. Generic domain model",
+      "kind": "section",
+      "parent_id": "TRK-TRACKER-0001",
+      "scope": "Unchanged from v3 (approved): ten generic entities; stable identity, hierarchy, cross-refs, source doc + location, original terminology, approval/amendment history, evidence refs, four-timestamp lifecycle; byte-identical Markdown preservation; `TRK-` IDs with source-native aliases; harvest + interpret import with human-approved baselines. Firewall note stands. C-1 note: the Sprite tool's data-bundle input uses these same generic types serialized — no new domain concepts.",
+      "source_ref": "tracker:plans/plan4.md#L148"
+    },
+    {
+      "id": "TRK-TRACKER-0008",
+      "title": "6. Agent interaction and prompt governance",
+      "kind": "section",
+      "parent_id": "TRK-TRACKER-0001",
+      "scope": "Unchanged from v3 (approved): versioned policy; persisted dynamic prompts with ID/time/hash/refs; stale detection; nine-op CLI-canonical protocol; env-carried credential with service-side enforcement; idempotency-keyed reports; untrusted-content quoting with redaction.",
+      "source_ref": "tracker:plans/plan4.md#L158"
+    },
+    {
+      "id": "TRK-TRACKER-0009",
+      "title": "7. Repository and evidence workflow (C-2 step 7 enforced)",
+      "kind": "section",
+      "parent_id": "TRK-TRACKER-0001",
+      "scope": "v3 lifecycle with step 7 enforcement-corrected per C-2 (executor spec §12):",
+      "source_ref": "tracker:plans/plan4.md#L165"
+    },
+    {
+      "id": "TRK-TRACKER-0010",
+      "title": "8. GEA dashboard scope",
+      "kind": "section",
+      "parent_id": "TRK-TRACKER-0001",
+      "scope": "Unchanged from v3 (approved): pinned GEA 1.5.1, Vite build, embedded `dist/`, no CDN; Focus Console theme tokens; seven read-only views; honesty rules; external `tracker-release.json` binding (envelope + `webDist`) verified by `tracker verify-release`. C-1 note: the dashboard is the local Tracker interface and is NOT bundled into the Sprite deployment artifact — the GEA binding question for deployed frontends does not arise in this POC, per the review's scoping.",
+      "source_ref": "tracker:plans/plan4.md#L191"
+    },
+    {
+      "id": "TRK-TRACKER-0011",
+      "title": "9. Integration boundaries (C-1 row 9 added)",
+      "kind": "section",
+      "parent_id": "TRK-TRACKER-0001",
+      "scope": "v3 rows 1–8 kept; row 1 wording updated for the restored lane; row 9 added.",
+      "source_ref": "tracker:plans/plan4.md#L201"
+    },
+    {
+      "id": "TRK-TRACKER-0012",
+      "title": "10. Phased implementation plan (C-1/C-2 applied)",
+      "kind": "section",
+      "parent_id": "TRK-TRACKER-0001",
+      "scope": "v3 sequencing kept; corrections only where a blocker lands.",
+      "source_ref": "tracker:plans/plan4.md#L220",
+      "aliases": [
+        "10"
+      ]
+    },
+    {
+      "id": "TRK-TRACKER-0013",
+      "title": "11. Acceptance matrix (C-1/C-2 rows added)",
+      "kind": "section",
+      "parent_id": "TRK-TRACKER-0001",
+      "scope": "States P/I/V/A; no phase advances on code alone. v3 rows kept; new rows marked.",
+      "source_ref": "tracker:plans/plan4.md#L308",
+      "aliases": [
+        "11"
+      ]
+    },
+    {
+      "id": "TRK-TRACKER-0014",
+      "title": "12. Security and quality strategy (C-2 isolation specified)",
+      "kind": "section",
+      "parent_id": "TRK-TRACKER-0001",
+      "scope": "v3 posture kept; executor gains an enforcement layer. Read-only observers; allowlisted paths with symlink/traversal rejection; env-carried credentials with redaction; untrusted-doc quoting + injection tests; local auth with task-scoped identity; hash-chained records; no self-approval, autonomous edits, commits/pushes, cloud mutations (outside gated 8-S), or production credentials. Dashboard read-only.",
+      "source_ref": "tracker:plans/plan4.md#L337",
+      "aliases": [
+        "12"
+      ]
+    },
+    {
+      "id": "TRK-TRACKER-0015",
+      "title": "13. Dogfooding strategy",
+      "kind": "section",
+      "parent_id": "TRK-TRACKER-0001",
+      "scope": "v3 strategy kept; Sprite demo appended per C-1. Framework v0 vs `f5525f7`; Studio v0 PROPOSED vs `19cdea3`; Tracker baseline = §10 hereof from Phase 8. Local demo = `tracker assess` × 3 + agent task + validate/register/app-record transcript + release binding + `verify-release`. Gated demo 8-S (D-S only) = provision/ready/invoke/retire transcript with destroy confirm, or a recorded deferral. Gaps render as gaps; withheld gates render as withheld, never as silent skips.",
+      "source_ref": "tracker:plans/plan4.md#L389",
+      "aliases": [
+        "13"
+      ]
+    },
+    {
+      "id": "TRK-TRACKER-0016",
+      "title": "14. Risks and unresolved decisions",
+      "kind": "section",
+      "parent_id": "TRK-TRACKER-0001",
+      "scope": "v3 R-1–R-9 kept; R-10/R-11 added; D-A3 superseded by D-A4; D-S added.",
+      "source_ref": "tracker:plans/plan4.md#L399",
+      "aliases": [
+        "14"
+      ]
+    },
+    {
+      "id": "TRK-TRACKER-0017",
+      "title": "15. Post-POC roadmap",
+      "kind": "section",
+      "parent_id": "TRK-TRACKER-0001",
+      "scope": "v3 line kept: local core authoritative; Sprite lane proves readiness without hosted operation. Ordered extensions: (1) GitHub API/CI metadata (corroborating only); (2) Studio-hosted graduation; (3) Box/document connectors; (4) scheduled assessments + history; (5) richer collectors; (6) more agent adapters; (7) durable governance workflows (workload decisions each); (8) container/namespace executor providers (Docker parity, reference-clone optimizations with integrity analyses, Landlock evaluation); (9) D-X local deployment target (cross-repo, separately authorized). §3 non-goals stay non-goals until individually approved.",
+      "source_ref": "tracker:plans/plan4.md#L423",
+      "aliases": [
+        "15"
+      ]
+    },
+    {
+      "id": "TRK-TRACKER-0018",
+      "title": "16. Final quality test (prompt §16, v4-confirmed)",
+      "kind": "section",
+      "parent_id": "TRK-TRACKER-0001",
+      "scope": "All twelve answers stand; C-1/C-2 deltas noted:",
+      "source_ref": "tracker:plans/plan4.md#L435",
+      "aliases": [
+        "16",
+        "v4-confirmed"
+      ]
+    },
+    {
+      "id": "TRK-TRACKER-0019",
+      "title": "17. Sources",
+      "kind": "section",
+      "parent_id": "TRK-TRACKER-0001",
+      "scope": "No new external claims in v4; v1 §17 (GEA repo, GEA `package.json`, jsdelivr `@geajs/core` 1.5.1) still covers every external name. C-1/C-2 claims trace to local files and the machine probe in §1 (findings 16–17), 2026-11-29: `fly/sprites.go` (SpriteAdapter, sprites-go v0.2.2), `fly/lifecycle.go` (surface), `tools/build_provision.go` (provision pattern), `server/deploy.go` (provision/status flow), `contract/tasks.go` (SpritePolicy/TaskAuthority/TaskRecord), `deploy/targets.go` (TaskRequest), `apps/lifecycle.go` (ready = https URL), kernel `6.14.0-37-generic`, `unshare -Urm` success, `user.max_user_namespaces=50809`, Docker absent.",
+      "source_ref": "tracker:plans/plan4.md#L457",
+      "aliases": [
+        "17"
+      ]
+    }
+  ]
+}

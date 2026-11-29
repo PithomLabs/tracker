@@ -1,0 +1,94 @@
+{
+  "tracker_backup_version": 1,
+  "project": "miniapp-studio",
+  "created_at": "2026-11-29T09:36:26.080046958Z",
+  "files": [
+    {
+      "path": "plans/assessments/miniapp-studio/asm-miniapp-studio-20261129-032703.json",
+      "sha256": "e1fc1c4bd2fe749c20a28f5ba551ecba6ee76e296a6ed4e8341c24cbb8d58726",
+      "size": 14059
+    },
+    {
+      "path": "plans/assessments/miniapp-studio/asm-miniapp-studio-20261129-085804-922dd82c.json",
+      "sha256": "ce0a714da62d52e766a7c13bec02f00e7835ff53d60bfe17a12ee8c8b22d7145",
+      "size": 16143
+    },
+    {
+      "path": "plans/baselines/miniapp-studio/v1.json",
+      "sha256": "229ec4e60d47d2115e29d9489a00807e29fd78156da9022caced47232b886497",
+      "size": 36132
+    },
+    {
+      "path": "plans/contexts/ctx-33f8a7381d303af120d99ac7733370b3.json",
+      "sha256": "7eb67001f89c65f2243965274f3627c59d3863e95156287f35a01febbb834b39",
+      "size": 890
+    },
+    {
+      "path": "plans/contexts/ctx-4883cb671dea96d1c045a66a05180b9d.json",
+      "sha256": "aac7f4f27ff791abd02477ff2d8a169e4890e3e694db02e8e7f46e60fbc6a22b",
+      "size": 890
+    },
+    {
+      "path": "plans/contexts/ctx-49f72db612c194873a9a275ad54872b7.json",
+      "sha256": "dc6321dee83f14dca988d5c7425492fc8535945d1cb76eb24bbc89e57fae38be",
+      "size": 889
+    },
+    {
+      "path": "plans/contexts/ctx-5efcb9d22ea3d95f71e2c6a0fe528582.json",
+      "sha256": "c4de22a9a5e7305a985198ac32b5e2bd50c92b83e0b8bcc618576765c2934d0f",
+      "size": 890
+    },
+    {
+      "path": "plans/contexts/ctx-6d92652510006b34687b9f7cb2659aa1.json",
+      "sha256": "6c3a450af3d312af29193051f3b6eadd35ecda7d55414256c63c7f0a273670d7",
+      "size": 890
+    },
+    {
+      "path": "plans/contexts/ctx-93baff7b8eb542c405b2fff9009b673c.json",
+      "sha256": "3235ef5d3b728151c07bf00f2e318f215469932fe2768bc1598499eb841bf657",
+      "size": 890
+    },
+    {
+      "path": "plans/contexts/ctx-ea024e38a05929ff11148c2c280dae05.json",
+      "sha256": "5bd4fa419ded3d52b68b289fed3fe6473285ad0646e232192fea5a4d936ba90a",
+      "size": 890
+    },
+    {
+      "path": "plans/ledger/miniapp-studio.jsonl",
+      "sha256": "355e3685fbc0e989b25667e4023e7eff7fc7c9535e94c4c904d85d8da4597755",
+      "size": 101206
+    },
+    {
+      "path": "plans/projections/miniapp-studio/summary.json",
+      "sha256": "84b5300c933db0834ff7c1fdbf25e5592adecbe2825f969c392ad67641e299c3",
+      "size": 62
+    },
+    {
+      "path": "plans/projections/miniapp-studio/taxonomy-v1.json",
+      "sha256": "a3fb3a1ee3ee308b65d2d6c8e09888f8a215ac43691cb399da6d21ca4d58fe5e",
+      "size": 7805
+    },
+    {
+      "path": "plans/projects/miniapp-studio.draft.json",
+      "sha256": "5796ca80e9453f83d8912c17633ddf7981d7bbfe551f92ebf8f8614adcc790a2",
+      "size": 1349
+    },
+    {
+      "path": "plans/projects/miniapp-studio.json",
+      "sha256": "bc6665e31a7bbd2ba3a7cb42e3231d1feb7fcfeea17a05e7cf7bd2eb1ae8b4dc",
+      "size": 607
+    },
+    {
+      "path": "plans/sessions/ses-20261129-8ea38b8c.json",
+      "sha256": "ab9559327af91a048ea49441b1cfce1933fedc8dc92957100141f34d3c808839",
+      "size": 195
+    },
+    {
+      "path": "plans/sessions/ses-20261129-8ea38b8c.reports.jsonl",
+      "sha256": "902fd393fa72455f300dfbca0fba12c1aae49ddf483438c9c93e1424af59d69a",
+      "size": 233
+    }
+  ],
+  "ledger_sequence": 91,
+  "governance_revision": 52
+}

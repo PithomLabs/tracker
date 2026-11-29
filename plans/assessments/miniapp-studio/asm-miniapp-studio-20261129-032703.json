@@ -1,0 +1,447 @@
+{
+  "id": "asm-miniapp-studio-20261129-032703",
+  "project": "miniapp-studio",
+  "baseline": "v1",
+  "created_at": "2026-11-29T03:27:03.433440861Z",
+  "items": [
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0001",
+      "status": "blocked",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "evidence": [
+        "report:ses-20261129-8ea38b8c-001"
+      ],
+      "gaps": [
+        "open blockers reported"
+      ],
+      "note": "D-4 umbrella approval open; Ultimate Roadmap remains a proposal, baseline held as proposed."
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0002",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0003",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0004",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0005",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0006",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0007",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0008",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0009",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0010",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0011",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0012",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0013",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0014",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0015",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0016",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0017",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0018",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0019",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0020",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0021",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0022",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0023",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0024",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0025",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0026",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0027",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0028",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0029",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0030",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0031",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0032",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0033",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0034",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0035",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0036",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0037",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0038",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0039",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0040",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0041",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0042",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0043",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0044",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0045",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0046",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0047",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    },
+    {
+      "item_id": "TRK-MINIAPP-STUDIO-0048",
+      "status": "not-started",
+      "planned_at": "2026-11-29T03:23:00.210093883Z",
+      "gaps": [
+        "no implementation demonstrated"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "git-state",
+      "repo": "miniapp-studio",
+      "ref": "main@19cdea3d21c16a5a763b06f7273e1cf85d5627cf",
+      "observed_at": "2026-11-29T03:27:03.442711412Z",
+      "detail": "clean=true note="
+    },
+    {
+      "kind": "test-run",
+      "ref": "go vet ./...",
+      "observed_at": "2026-11-29T03:27:03.433440861Z",
+      "detail": "exit=0 truncated=false",
+      "exec": {
+        "command": [
+          "go",
+          "vet",
+          "./..."
+        ],
+        "workdir": "/home/chaschel/Documents/go/miniapp-studio",
+        "binary_sha256": "sha256:5f5eb6d0b2fb6aa0bb5d5f8c5f1c944e0de955c925f0111af92a9d8f79680b5b",
+        "started_at": "2026-11-29T03:27:03.45076794Z",
+        "exit_code": 0,
+        "output_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "output": "",
+        "truncated": false
+      }
+    },
+    {
+      "kind": "test-run",
+      "ref": "go test -short -count=1 ./...",
+      "observed_at": "2026-11-29T03:27:03.433440861Z",
+      "detail": "exit=0 truncated=false",
+      "exec": {
+        "command": [
+          "go",
+          "test",
+          "-short",
+          "-count=1",
+          "./..."
+        ],
+        "workdir": "/home/chaschel/Documents/go/miniapp-studio",
+        "binary_sha256": "sha256:5f5eb6d0b2fb6aa0bb5d5f8c5f1c944e0de955c925f0111af92a9d8f79680b5b",
+        "started_at": "2026-11-29T03:27:06.082105271Z",
+        "exit_code": 0,
+        "output_sha256": "sha256:766d61e47392a5810c8645db50469b205331ac268c68018046b267f608acf6bb",
+        "output": "?   \tgithub.com/PithomLabs/miniapp-studio\t[no test files]\nok  \tgithub.com/PithomLabs/miniapp-studio/apps\t0.014s\nok  \tgithub.com/PithomLabs/miniapp-studio/artifact\t0.020s\nok  \tgithub.com/PithomLabs/miniapp-studio/attest\t0.018s\nok  \tgithub.com/PithomLabs/miniapp-studio/automation\t0.031s\nok  \tgithub.com/PithomLabs/miniapp-studio/availability\t0.036s\nok  \tgithub.com/PithomLabs/miniapp-studio/broker\t0.046s\nok  \tgithub.com/PithomLabs/miniapp-studio/capability\t0.032s\nok  \tgithub.com/PithomLabs/miniapp-studio/clicontract\t0.014s\nok  \tgithub.com/PithomLabs/miniapp-studio/cmd/gateway\t0.052s\n?   \tgithub.com/PithomLabs/miniapp-studio/cmd/hostexec\t[no test files]\nok  \tgithub.com/PithomLabs/miniapp-studio/cmd/studio\t0.106s\nok  \tgithub.com/PithomLabs/miniapp-studio/connector\t0.013s\nok  \tgithub.com/PithomLabs/miniapp-studio/dbenv\t0.083s\nok  \tgithub.com/PithomLabs/miniapp-studio/e2e/boundary_b\t0.015s\n?   \tgithub.com/PithomLabs/miniapp-studio/e2e/phase_d/cmd/genfixture\t[no test files]\nok  \tgithub.com/PithomLabs/miniapp-studio/fly\t0.128s\nok  \tgithub.com/PithomLabs/miniapp-studio/gateway\t3.296s\nok  \tgithub.com/PithomLabs/miniapp-studio/hostexec\t0.840s\nok  \tgithub.com/PithomLabs/miniapp-studio/invite\t0.014s\nok  \tgithub.com/PithomLabs/miniapp-studio/migratedb\t3.274s\nok  \tgithub.com/PithomLabs/miniapp-studio/r0\t0.006s\nok  \tgithub.com/PithomLabs/miniapp-studio/receipts\t0.008s\nok  \tgithub.com/PithomLabs/miniapp-studio/render\t0.079s\nok  \tgithub.com/PithomLabs/miniapp-studio/runner\t0.164s\nok  \tgithub.com/PithomLabs/miniapp-studio/sandbox\t0.418s\nok  \tgithub.com/PithomLabs/miniapp-studio/secrets\t0.074s\nok  \tgithub.com/PithomLabs/miniapp-studio/server\t1.832s\nok  \tgithub.com/PithomLabs/miniapp-studio/spec\t0.049s\nok  \tgithub.com/PithomLabs/miniapp-studio/spike\t0.013s\nok  \tgithub.com/PithomLabs/miniapp-studio/store\t0.241s\nok  \tgithub.com/PithomLabs/miniapp-studio/testdb\t0.391s\nok  \tgithub.com/PithomLabs/miniapp-studio/testrunner\t1.034s\nok  \tgithub.com/PithomLabs/miniapp-studio/tools\t0.026s\nok  \tgithub.com/PithomLabs/miniapp-studio/w1pilot\t0.011s\n",
+        "truncated": false
+      }
+    }
+  ]
+}

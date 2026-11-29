@@ -1,0 +1,102 @@
+{
+  "project": "tracker",
+  "version": "v2",
+  "terms": [
+    {
+      "term": "10",
+      "kind": "reference-id",
+      "source_refs": [
+        "tracker:plans/plan4.md#L220"
+      ],
+      "status": "unreviewed",
+      "since_version": "v2"
+    },
+    {
+      "term": "11",
+      "kind": "reference-id",
+      "source_refs": [
+        "tracker:plans/plan4.md#L308"
+      ],
+      "status": "unreviewed",
+      "since_version": "v2"
+    },
+    {
+      "term": "12",
+      "kind": "reference-id",
+      "source_refs": [
+        "tracker:plans/plan4.md#L337"
+      ],
+      "status": "unreviewed",
+      "since_version": "v2"
+    },
+    {
+      "term": "13",
+      "kind": "reference-id",
+      "source_refs": [
+        "tracker:plans/plan4.md#L389"
+      ],
+      "status": "unreviewed",
+      "since_version": "v2"
+    },
+    {
+      "term": "14",
+      "kind": "reference-id",
+      "source_refs": [
+        "tracker:plans/plan4.md#L399"
+      ],
+      "status": "unreviewed",
+      "since_version": "v2"
+    },
+    {
+      "term": "15",
+      "kind": "reference-id",
+      "source_refs": [
+        "tracker:plans/plan4.md#L423"
+      ],
+      "status": "unreviewed",
+      "since_version": "v2"
+    },
+    {
+      "term": "16",
+      "kind": "reference-id",
+      "source_refs": [
+        "tracker:plans/plan4.md#L435"
+      ],
+      "status": "unreviewed",
+      "since_version": "v2"
+    },
+    {
+      "term": "17",
+      "kind": "reference-id",
+      "source_refs": [
+        "tracker:plans/plan4.md#L457"
+      ],
+      "status": "unreviewed",
+      "since_version": "v2"
+    },
+    {
+      "term": "section",
+      "definition": "A titled document division.",
+      "status": "defined",
+      "since_version": "v1"
+    },
+    {
+      "term": "v4",
+      "kind": "reference-id",
+      "source_refs": [
+        "tracker:plans/plan4.md#L1"
+      ],
+      "status": "unreviewed",
+      "since_version": "v2"
+    },
+    {
+      "term": "v4-confirmed",
+      "kind": "reference-id",
+      "source_refs": [
+        "tracker:plans/plan4.md#L435"
+      ],
+      "status": "unreviewed",
+      "since_version": "v2"
+    }
+  ]
+}

@@ -1,0 +1,1279 @@
+{
+  "project": "miniapp-studio",
+  "version": "v2",
+  "status": "proposed",
+  "created_at": "2026-11-29T10:47:54.319168926Z",
+  "repo_states": [
+    {
+      "project": "miniapp-studio",
+      "repo": "miniapp-studio",
+      "path": "/home/chaschel/Documents/go/miniapp-studio",
+      "remote": "https://github.com/PithomLabs/miniapp-studio",
+      "branch": "main",
+      "head": "19cdea3d21c16a5a763b06f7273e1cf85d5627cf",
+      "clean": false,
+      "status_porcelain": "?? plans/miniapp-studio-roadmap-v2.md\n",
+      "inspected_at": "2026-11-29T10:47:54.310515475Z"
+    }
+  ],
+  "sources": [
+    {
+      "path": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md",
+      "sha256": "sha256:ca8cef73634260a04ae50aa9b679c113a10d3728a20f13634cddc0646d88ba58"
+    }
+  ],
+  "items": [
+    {
+      "id": "TRK-MINIAPP-STUDIO-0001",
+      "title": "Miniapp Studio Engineering Delivery Baseline (CANDIDATE v2 — PROPOSED, unapproved)",
+      "kind": "section",
+      "children": [
+        "TRK-MINIAPP-STUDIO-0002",
+        "TRK-MINIAPP-STUDIO-0008",
+        "TRK-MINIAPP-STUDIO-0014",
+        "TRK-MINIAPP-STUDIO-0018",
+        "TRK-MINIAPP-STUDIO-0023",
+        "TRK-MINIAPP-STUDIO-0030",
+        "TRK-MINIAPP-STUDIO-0034",
+        "TRK-MINIAPP-STUDIO-0036",
+        "TRK-MINIAPP-STUDIO-0038",
+        "TRK-MINIAPP-STUDIO-0042",
+        "TRK-MINIAPP-STUDIO-0044",
+        "TRK-MINIAPP-STUDIO-0046",
+        "TRK-MINIAPP-STUDIO-0051",
+        "TRK-MINIAPP-STUDIO-0058",
+        "TRK-MINIAPP-STUDIO-0060",
+        "TRK-MINIAPP-STUDIO-0070"
+      ],
+      "scope": "\u003e Candidate reconstruction for owner review. PROPOSED ONLY: nothing \u003e here is approved, and no item is actionable until the owner \u003e approves this baseline. Source documents: the Ultimate Roadmap \u003e (PROPOSAL with owner-approved Part II amendments), owner-gate \u003e results (W1 PILOT), the DBOS pilot evidence file, prompt40 review \u003e (recommendation, not a decision), and repository state at the \u003e verified commit. Item codes (G0/P0-P9/F0/U1/U2/R0-R8/X1) are \u003e stable dependency aliases; phases stay sequenced, tracks stay \u003e vocabulary, Roadmap A and B stay distinct.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L1",
+      "aliases": [
+        "v2"
+      ],
+      "role": "section"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0002",
+      "title": "G0 Governance decisions (scoped; OPEN unless noted)",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0001",
+      "children": [
+        "TRK-MINIAPP-STUDIO-0003",
+        "TRK-MINIAPP-STUDIO-0004",
+        "TRK-MINIAPP-STUDIO-0005",
+        "TRK-MINIAPP-STUDIO-0006",
+        "TRK-MINIAPP-STUDIO-0007"
+      ],
+      "scope": "Closed record: D-3 milestone numbering B0–B5 is locked per owner rejection of B1–B6 (Ultimate Roadmap sections 4.1 and 13); no work remains and nothing depends on it.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L13",
+      "aliases": [
+        "G0"
+      ],
+      "role": "section"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0003",
+      "title": "G0-D1 Tenancy topology ADR (OPEN decision)",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0002",
+      "depends_on": [
+        "TRK-MINIAPP-STUDIO-0016"
+      ],
+      "criteria": [
+        "Acceptance: a written ADR records shared-vs-dedicated topology per tier with cost/isolation evidence.",
+        "Acceptance: the ADR is accepted by the owner in a recorded decision.",
+        "Requires P1-2"
+      ],
+      "scope": "Decide the Neon topology per tenant tier with cost and isolation tradeoffs shown, closing the D-1 question. Source: Ultimate Roadmap §7 §13 + PII.7 F0-1; requires the tenancy ADR packet first.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L17",
+      "aliases": [
+        "G0-D1"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0004",
+      "title": "G0-D2 RPA scope confirmation (OPEN decision)",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0002",
+      "criteria": [
+        "Acceptance: the owner records API-centric scope and the UI-RPA deferral explicitly.",
+        "Acceptance: no miniapp scope claims browser-automation capability."
+      ],
+      "scope": "Confirm API-centric RPA now and UI-RPA deferred as a separate future capability with its own security ADR. Source: Ultimate Roadmap §2.3 §13.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L28",
+      "aliases": [
+        "G0-D2"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0005",
+      "title": "G0-D4 Umbrella roadmap ratification (OPEN decision, scoped)",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0002",
+      "criteria": [
+        "Acceptance: the owner records ratification with stated amendments, or records what remains open.",
+        "Acceptance: no work item depends on this decision except by explicit source requirement."
+      ],
+      "scope": "Ratify the umbrella roadmap under which existing streams and B-milestones continue. Scope is the ratification act itself: it gates NOTHING except scope explicitly conditioned on it, and no independently authorized stream waits on it. Source: Ultimate Roadmap §13.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L38",
+      "aliases": [
+        "G0-D4"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0006",
+      "title": "G0-D5 UI deployment topology (OPEN decision)",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0002",
+      "criteria": [
+        "Acceptance: a written ADR records the topology with evidence.",
+        "Acceptance: the ADR is accepted by the owner in a recorded decision."
+      ],
+      "scope": "Decide one frontend with separate workspaces versus distinct frontends for the two UI experiences, on evidence, with shared backend regardless. Source: Ultimate Roadmap §13 + PII.7 F0-2.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L50",
+      "aliases": [
+        "G0-D5"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0007",
+      "title": "G0-W1 DBOS scope discrepancy (OPEN decision)",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0002",
+      "criteria": [
+        "Acceptance: the owner records ADOPT, REJECT, or DEFER for W1 in a superseding decision.",
+        "Acceptance: the recorded scope names exact workloads, families, and exclusions."
+      ],
+      "scope": "Reconcile the recorded W1 PILOT (owner-gate results, bounded, PILOT-only) with the prompt40 ADOPT recommendation and its evidence. Until resolved, the narrower PILOT scope governs and nothing here authorizes platform-wide DBOS adoption or general Class D workloads. Source: owner-gate results + DBOS pilot evidence + prompt40 review.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L60",
+      "aliases": [
+        "G0-W1"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0008",
+      "title": "P0 Phase 0 close-out (foundations)",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0001",
+      "children": [
+        "TRK-MINIAPP-STUDIO-0009",
+        "TRK-MINIAPP-STUDIO-0010",
+        "TRK-MINIAPP-STUDIO-0011",
+        "TRK-MINIAPP-STUDIO-0012",
+        "TRK-MINIAPP-STUDIO-0013"
+      ],
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L73",
+      "aliases": [
+        "P0"
+      ],
+      "role": "section"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0009",
+      "title": "P0-1 D1 gateway verification",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0008",
+      "criteria": [
+        "Acceptance: gateway verification checks pass on a clean checkout.",
+        "Acceptance: evidence names the verified revision."
+      ],
+      "scope": "Verify the D1 gateway corrections (Local-only) with executable proof. Source: Ultimate Roadmap §14; code under review in `gateway/`.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L75",
+      "aliases": [
+        "D1",
+        "P0-1"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0010",
+      "title": "P0-2 D2 clean-slate matrix (two passes)",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0008",
+      "criteria": [
+        "Acceptance: two consecutive clean-slate passes recorded with evidence.",
+        "Acceptance: no pass reuses state from a prior run."
+      ],
+      "scope": "Complete two consecutive clean-slate verification passes of the restructured Boundary B matrix (Local-only). Source: Ultimate Roadmap §14.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L85",
+      "aliases": [
+        "D2",
+        "P0-2"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0011",
+      "title": "P0-3 D3 reconciliation evidence",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0008",
+      "criteria": [
+        "Acceptance: each role-separation claim cites accepted evidence or is marked open.",
+        "Acceptance: conflicts are listed with resolutions, not silently dropped."
+      ],
+      "scope": "Reconcile role separation against the accepted U5.12 and U5.12.1 evidence. Source: Ultimate Roadmap §14.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L95",
+      "aliases": [
+        "D3",
+        "P0-3"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0012",
+      "title": "P0-4 Commit plan approval",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0008",
+      "depends_on": [
+        "TRK-MINIAPP-STUDIO-0009",
+        "TRK-MINIAPP-STUDIO-0010",
+        "TRK-MINIAPP-STUDIO-0011"
+      ],
+      "criteria": [
+        "Acceptance: the owner records GO with the evidence reviewed.",
+        "Acceptance: provenance and dependency corrections are present before GO.",
+        "Requires P0-1, P0-2, P0-3"
+      ],
+      "scope": "Approve the initial-commit plan after the D1–D3 evidence lands, then grant implementation GO only after immutable-image provenance and the B2/B3 dependency corrections land. Source: Ultimate Roadmap §14.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L104",
+      "aliases": [
+        "P0-4"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0013",
+      "title": "P0-5 R-5 read-only inventory baseline",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0008",
+      "criteria": [
+        "Acceptance: inventory lists existing resources with identifiers.",
+        "Acceptance: no cloud mutation was performed to produce it."
+      ],
+      "scope": "Deliver the read-only Fly/Neon inventory as the pre-Phase-4/6 baseline. Source: Ultimate Roadmap §14.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L116",
+      "aliases": [
+        "P0-5"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0014",
+      "title": "P1 Contracts and tenancy design",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0001",
+      "children": [
+        "TRK-MINIAPP-STUDIO-0015",
+        "TRK-MINIAPP-STUDIO-0016",
+        "TRK-MINIAPP-STUDIO-0017"
+      ],
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L125",
+      "aliases": [
+        "P1"
+      ],
+      "role": "section"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0015",
+      "title": "P1-1 Platform contracts freeze",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0014",
+      "criteria": [
+        "Acceptance: each contract exists as an ADR plus enforcing code or validator.",
+        "Acceptance: the admission validator rejects violating manifests with typed errors.",
+        "Acceptance: the contract test suite including fault injection is green."
+      ],
+      "scope": "Freeze platform contracts as code plus ADRs: sync-first envelope, effect ledger protocol, approval table semantics, idempotency identity and entity key rules, manifest schema, trust modes, blast-radius limits. Source: Ultimate Roadmap §9.2 Phase 1.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L127",
+      "aliases": [
+        "P1-1"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0016",
+      "title": "P1-2 Tenancy ADR set",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0014",
+      "criteria": [
+        "Acceptance: each listed topic has a written ADR or an explicit deferral.",
+        "Acceptance: the packet is submitted as an owner review packet."
+      ],
+      "scope": "Draft the tenancy ADR packet: tenant model, Neon topology per tier, credential inheritance and rotation, provisioning and offboarding lifecycle, quotas. Source: Ultimate Roadmap §7 §9.2 Phase 1 + PII.2.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L140",
+      "aliases": [
+        "P1-2"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0017",
+      "title": "P1-3 Staging and production ADR scheduling",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0014",
+      "criteria": [
+        "Acceptance: each deliverable has an owner and a scheduled milestone.",
+        "Acceptance: no implementation claims staging or production readiness first."
+      ],
+      "scope": "Schedule the Gap 4 design deliverables: topology, migration gating, release rehearsal, rollback drill. Source: Ultimate Roadmap §9.2 Phase 1.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L151",
+      "aliases": [
+        "P1-3"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0018",
+      "title": "P2 Class A/B substrate and initial Catalog",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0001",
+      "children": [
+        "TRK-MINIAPP-STUDIO-0019",
+        "TRK-MINIAPP-STUDIO-0020",
+        "TRK-MINIAPP-STUDIO-0021",
+        "TRK-MINIAPP-STUDIO-0022"
+      ],
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L161",
+      "aliases": [
+        "P2"
+      ],
+      "role": "section"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0019",
+      "title": "P2-1 Class A handler path",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0018",
+      "criteria": [
+        "Acceptance: authorization runs before dispatch on every invocation path.",
+        "Acceptance: external calls are ledgered with audit records.",
+        "Acceptance: transaction and idempotency-replay tests pass."
+      ],
+      "scope": "Deliver the Class A handler-plus-transaction path with authorization-before-dispatch, audit, and ledgered external calls. Evidence in tree: `runner/` admission and interpreter with tests; `spec/` MiniappSpec validation. Source: Ultimate Roadmap §9.2 Phase 2.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L163",
+      "aliases": [
+        "P2-1"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0020",
+      "title": "P2-2 Class B background substrate",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0018",
+      "depends_on": [
+        "TRK-MINIAPP-STUDIO-0050"
+      ],
+      "criteria": [
+        "Acceptance: enqueue is transactional with unique keys.",
+        "Acceptance: retry, terminal, and dead-letter behavior are demonstrated by tests.",
+        "Requires F0-4"
+      ],
+      "scope": "Deliver transactional enqueue with unique keys, retry and terminal policy, and dead-letter inspection, on the substrate selected by the runtime evaluation. River is the stated candidate and is NOT currently a dependency — substrate selection is genuinely open. Source: Ultimate Roadmap §9.2 Phase 2.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L176",
+      "aliases": [
+        "P2-2"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0021",
+      "title": "P2-3 Catalog scene v0",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0018",
+      "criteria": [
+        "Acceptance: the scene renders live manifests for the selected tenant.",
+        "Acceptance: class, trust mode, limits, and digest are visible per tool."
+      ],
+      "scope": "Render the manifest registry per tool per tenant (class, trust, limits, digest). No catalog code exists today. Source: Ultimate Roadmap §8 §9.2 Phase 2.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L190",
+      "aliases": [
+        "P2-3",
+        "v0"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0022",
+      "title": "P2-4 Dogfood miniapps",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0018",
+      "criteria": [
+        "Acceptance: each miniapp carries a recorded lowest-sufficient classification.",
+        "Acceptance: probes demonstrate each automation end to end."
+      ],
+      "scope": "Ship Studio's own internal automations as the first real miniapps, each classified lowest-sufficient with probes. Source: Ultimate Roadmap §9.2 Phase 2.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L200",
+      "aliases": [
+        "P2-4"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0023",
+      "title": "P3 Effects and capability boundary",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0001",
+      "children": [
+        "TRK-MINIAPP-STUDIO-0024",
+        "TRK-MINIAPP-STUDIO-0025",
+        "TRK-MINIAPP-STUDIO-0026",
+        "TRK-MINIAPP-STUDIO-0027",
+        "TRK-MINIAPP-STUDIO-0028",
+        "TRK-MINIAPP-STUDIO-0029"
+      ],
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L210",
+      "aliases": [
+        "P3"
+      ],
+      "role": "section"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0024",
+      "title": "P3-1 Capability proxy",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0023",
+      "criteria": [
+        "Acceptance: a traced call proves credentials absent from payload, log, and checkpoint.",
+        "Acceptance: unapproved capability invocation is refused with a typed error."
+      ],
+      "scope": "Deliver the proxy so credentials never appear in payloads, logs, or checkpoints. No proxy component exists today. Source: Ultimate Roadmap §9.2 Phase 3.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L212",
+      "aliases": [
+        "P3-1"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0025",
+      "title": "P3-2 Credential broker",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0023",
+      "criteria": [
+        "Acceptance: refresh material never leaves broker memory in any trace.",
+        "Acceptance: token scope binds tenant, provider, capability, and execution intent.",
+        "Acceptance: lease rows record issue and use without token material."
+      ],
+      "scope": "Tenant credential brokerage exists: `broker/` mints short-lived tenant-scoped tokens with refresh material held encrypted. This item covers verification and hardening of that path. Source: Ultimate Roadmap §9.2 Phase 3; code in `broker/`.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L222",
+      "aliases": [
+        "P3-2"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0026",
+      "title": "P3-3 Effect ledger with UNKNOWN quarantine",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0023",
+      "criteria": [
+        "Acceptance: crash-after-send yields UNKNOWN plus quarantine, never silent duplication.",
+        "Acceptance: quarantined effects are listed with reconcile actions."
+      ],
+      "scope": "Deliver effect state tracking with UNKNOWN quarantine. No ledger component exists today. Source: Ultimate Roadmap §9.2 Phase 3.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L235",
+      "aliases": [
+        "P3-3"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0027",
+      "title": "P3-4 Reconciler sweeper",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0023",
+      "depends_on": [
+        "TRK-MINIAPP-STUDIO-0026"
+      ],
+      "criteria": [
+        "Acceptance: the sweeper reconciles UNKNOWN effects on schedule.",
+        "Acceptance: reconciliation is idempotent under re-runs.",
+        "Requires P3-3"
+      ],
+      "scope": "Deliver the periodic reconciler over the effect ledger. Depends on the ledger existing first. Source: Ultimate Roadmap §9.2 Phase 3.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L245",
+      "aliases": [
+        "P3-4"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0028",
+      "title": "P3-5 Kill switch",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0023",
+      "criteria": [
+        "Acceptance: flipping the switch stops new effects without a deploy.",
+        "Acceptance: in-flight effects resolve to a terminal state, never limbo."
+      ],
+      "scope": "Deliver a kill switch effective without redeploy. No such control exists today. Source: Ultimate Roadmap §9.2 Phase 3.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L256",
+      "aliases": [
+        "P3-5"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0029",
+      "title": "P3-6 Tenant and principal limits",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0023",
+      "criteria": [
+        "Acceptance: tenant A cannot touch tenant B effects in a negative test.",
+        "Acceptance: limit breaches refuse with typed errors, never silent drops."
+      ],
+      "scope": "Enforce per-tenant and per-principal limits with blast-radius containment. Partially present via tool limits; enforcement points need verification. Source: Ultimate Roadmap §9.2 Phase 3.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L265",
+      "aliases": [
+        "P3-6"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0030",
+      "title": "P4 CI as the third proof",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0001",
+      "children": [
+        "TRK-MINIAPP-STUDIO-0031",
+        "TRK-MINIAPP-STUDIO-0032",
+        "TRK-MINIAPP-STUDIO-0033"
+      ],
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L276",
+      "aliases": [
+        "P4"
+      ],
+      "role": "section"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0031",
+      "title": "P4-1 CI controller on Fly Machine",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0030",
+      "criteria": [
+        "Acceptance: duplicate and out-of-order webhooks collapse without double execution.",
+        "Acceptance: controller restart loses no queued validation work."
+      ],
+      "scope": "Deliver webhook verification, dedupe, durable execution requests, and concurrency and spend caps. No controller exists today. Source: Ultimate Roadmap §9.2 Phase 4.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L278",
+      "aliases": [
+        "P4-1"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0032",
+      "title": "P4-2 Per-run Neon branches",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0030",
+      "criteria": [
+        "Acceptance: one commit SHA validates against a clean branch and the branch is deleted after.",
+        "Acceptance: an abandoned branch is found and reclaimed by reconciliation."
+      ],
+      "scope": "Validate each run against a fresh child branch of the synthetic-data parent with migrations applied, credentials rotated, branch deleted after, and reconciliation for abandoned branches. Test-only branch machinery exists in `testdb/`; CI-operated branches do not. Source: Ultimate Roadmap §9.2 Phase 4.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L288",
+      "aliases": [
+        "P4-2"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0033",
+      "title": "P4-3 GitHub checks and branch protection",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0030",
+      "criteria": [
+        "Acceptance: a failing run reports a failing check.",
+        "Acceptance: a skipped run never reports success."
+      ],
+      "scope": "Publish results as GitHub checks with required checks and branch protection configured; failed or skipped checks never report green. Source: Ultimate Roadmap §9.2 Phase 4.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L301",
+      "aliases": [
+        "P4-3"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0034",
+      "title": "P5 Resident agent and handoff",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0001",
+      "children": [
+        "TRK-MINIAPP-STUDIO-0035"
+      ],
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L311",
+      "aliases": [
+        "P5"
+      ],
+      "role": "section"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0035",
+      "title": "P5-1 Builder Sprite live runbook",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0034",
+      "criteria": [
+        "Acceptance: one real task dispatches Studio to Sprite and back with evidence.",
+        "Acceptance: checkpoint-failure recovery is demonstrated, not asserted.",
+        "Acceptance: Workspace Preview is shown labeled as workspace preview only."
+      ],
+      "scope": "Execute the staged Part 2 runbook on the real Builder Sprite after gateway verification and per-operation owner authorization: provision/attach, holds, pause/wake, checkpoint/restore, single-writer lease, handoff receipts, evidence return. Gateway and session machinery exist; live proof is pending. Source: Ultimate Roadmap §9.2 Phase 5.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L313",
+      "aliases": [
+        "P5-1"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0036",
+      "title": "P6 Per-PR Application Preview",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0001",
+      "children": [
+        "TRK-MINIAPP-STUDIO-0037"
+      ],
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L328",
+      "aliases": [
+        "P6"
+      ],
+      "role": "section"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0037",
+      "title": "P6-1 Preview controller",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0036",
+      "criteria": [
+        "Acceptance: two simultaneous PRs never share mutable DB state.",
+        "Acceptance: a stale deploy cannot overwrite a newer commit.",
+        "Acceptance: PR close destroys everything, verified by reconciliation sweep.",
+        "Acceptance: unmerged code cannot reach staging or production."
+      ],
+      "scope": "Deliver per-PR Fly app plus Machines plus Neon PR branch with synthetic fixtures, migrations, credential rotation versus branch inheritance, serialized deploys per PR with SHA fencing, update-on-push, destroy-on-close plus scheduled reconciliation GC, cost caps, PR comments with URL and health, and agent read-only diagnostics without org credentials. Dry-run fixtures exist; no controller. Source: Ultimate Roadmap §9.2 Phase 6.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L330",
+      "aliases": [
+        "P6-1"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0038",
+      "title": "P7 Class C/D and Runs UI",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0001",
+      "children": [
+        "TRK-MINIAPP-STUDIO-0039",
+        "TRK-MINIAPP-STUDIO-0040",
+        "TRK-MINIAPP-STUDIO-0041"
+      ],
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L347",
+      "aliases": [
+        "P7"
+      ],
+      "role": "section"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0039",
+      "title": "P7-1 Class C framework",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0038",
+      "criteria": [
+        "Acceptance: kill-and-resume passes without replaying completed records.",
+        "Acceptance: per-record idempotency holds under duplicate delivery."
+      ],
+      "scope": "Deliver progress records, per-record idempotency, bounded concurrency, and partial-failure policy. No Class C machinery exists today. Source: Ultimate Roadmap §9.2 Phase 7.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L349",
+      "aliases": [
+        "P7-1"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0040",
+      "title": "P7-2 W1 DBOS integration follow-ups",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0038",
+      "criteria": [
+        "Acceptance: approval-state rechecks read authoritative state before acting.",
+        "Acceptance: the external-write gate refuses unauthorized writes.",
+        "Acceptance: the bootstrap procedure runs without manual database surgery."
+      ],
+      "scope": "Complete the bounded W1 integration on the existing pilot: authoritative approval-state rechecks, the external-write gate, and the production bootstrap and deployment procedure, keeping the always-available executor requirement. Scope stays PILOT-bounded until the owner records otherwise. Source: prompt40 review follow-ups + DBOS pilot evidence.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L360",
+      "aliases": [
+        "P7-2",
+        "W1"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0041",
+      "title": "P7-3 Runs scene v1",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0038",
+      "depends_on": [
+        "TRK-MINIAPP-STUDIO-0039"
+      ],
+      "criteria": [
+        "Acceptance: Class C progress shows processed, failed, and remaining counts.",
+        "Acceptance: Class D status, signal, and cancel are operator-checked.",
+        "Acceptance: the approval inbox lists confirm-mode invocations with expiry.",
+        "Requires P7-1"
+      ],
+      "scope": "Deliver progress display, workflow status with operator-checked signal and cancel, approval inbox, and quarantine and reconcile views. No Runs scene exists today. Source: Ultimate Roadmap §8 §9.2 Phase 7.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L375",
+      "aliases": [
+        "P7-3",
+        "v1"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0042",
+      "title": "P8 Staging",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0001",
+      "children": [
+        "TRK-MINIAPP-STUDIO-0043"
+      ],
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L388",
+      "aliases": [
+        "P8"
+      ],
+      "role": "section"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0043",
+      "title": "P8-1 Staging environment",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0042",
+      "depends_on": [
+        "TRK-MINIAPP-STUDIO-0037"
+      ],
+      "criteria": [
+        "Acceptance: a candidate promotes Preview to Staging with identical digest.",
+        "Acceptance: release and rollback are rehearsed with recorded evidence.",
+        "Requires P6-1"
+      ],
+      "scope": "Deliver the persistent staging Fly app plus persistent Neon staging branch with same-digest promotion from a Preview-passed candidate, migration rehearsal, restart/recovery drills, and representative non-production data policy. Policy only today. Source: Ultimate Roadmap §9.2 Phase 8.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L390",
+      "aliases": [
+        "P8-1"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0044",
+      "title": "P9 Production",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0001",
+      "children": [
+        "TRK-MINIAPP-STUDIO-0045"
+      ],
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L404",
+      "aliases": [
+        "P9"
+      ],
+      "role": "section"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0045",
+      "title": "P9-1 Production release",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0044",
+      "depends_on": [
+        "TRK-MINIAPP-STUDIO-0043"
+      ],
+      "criteria": [
+        "Acceptance: one real Studio release carries full provenance from commit to health.",
+        "Acceptance: the six-step demo direction is fully demonstrable.",
+        "Requires P8-1"
+      ],
+      "scope": "Deliver protected production Machines plus protected Neon production branch with explicit owner approval naming digest plus migration set, deploy, health verification, release history, preserved rollback, and the incident loop. Policy only today. Source: Ultimate Roadmap §9.2 Phase 9.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L406",
+      "aliases": [
+        "P9-1"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0046",
+      "title": "F0 Domain core",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0001",
+      "children": [
+        "TRK-MINIAPP-STUDIO-0047",
+        "TRK-MINIAPP-STUDIO-0048",
+        "TRK-MINIAPP-STUDIO-0049",
+        "TRK-MINIAPP-STUDIO-0050"
+      ],
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L420",
+      "aliases": [
+        "F0"
+      ],
+      "role": "section"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0047",
+      "title": "F0-1 Tenancy model implementation",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0046",
+      "depends_on": [
+        "TRK-MINIAPP-STUDIO-0003"
+      ],
+      "criteria": [
+        "Acceptance: tenant provisioning, suspension, and offboarding flows exist with tests.",
+        "Acceptance: per-tenant quotas and credential boundaries hold in negative tests.",
+        "Requires G0-D1"
+      ],
+      "scope": "Implement the PII.2 tenancy organization: scopes, workspaces, membership, delegation, company and agency patterns, tenant identity propagation, provisioning, offboarding, quotas. Exists today: tenant-bound envelopes (`artifact/`), tenant-scoped call contexts (`tools/`), isolation mechanics and tests. Missing: provisioning and offboarding flows, quota model, and the topology decision itself. Source: Ultimate Roadmap PII.2 §7.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L422",
+      "aliases": [
+        "F0-1"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0048",
+      "title": "F0-2 Automation entity",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0046",
+      "criteria": [
+        "Acceptance: draft through retired lifecycle transitions are tested.",
+        "Acceptance: promoted versions are immutable and content-addressed."
+      ],
+      "scope": "Deliver the first-class Automation entity with versions, workflows, runs, and deployment targets. The versioned immutable definition store exists (`automation/`); lifecycle, versioning, and run bindings need verification. Source: Ultimate Roadmap PII.2.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L439",
+      "aliases": [
+        "F0-2"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0049",
+      "title": "F0-3 Domain types gate",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0046",
+      "criteria": [
+        "Acceptance: the package compiles with no storage, transport, or UI imports.",
+        "Acceptance: validation rejects malformed artifacts with typed errors."
+      ],
+      "scope": "Freeze the R0 thin contracts (artifact vocabulary, lifecycles, policy rules) as Go types with validation. Exists as semantics-only package `r0/`. Source: Ultimate Roadmap PII.5.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L451",
+      "aliases": [
+        "F0-3"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0050",
+      "title": "F0-4 Runtime substrate evaluation",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0046",
+      "criteria": [
+        "Acceptance: each candidate has a written evaluation against R3 requirements.",
+        "Acceptance: the selection names what each substrate must and must not do."
+      ],
+      "scope": "Evaluate runtime substrates against R3 requirements per governing decision 14 (River candidacy, DBOS boundaries, Go handler scope) and record the selection. No evaluation record exists today. Source: Ultimate Roadmap PII.7 F0-3.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L462",
+      "aliases": [
+        "F0-4"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0051",
+      "title": "U1 Roadmap A areas (Focus Console, B0–B5)",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0001",
+      "children": [
+        "TRK-MINIAPP-STUDIO-0052",
+        "TRK-MINIAPP-STUDIO-0053",
+        "TRK-MINIAPP-STUDIO-0054",
+        "TRK-MINIAPP-STUDIO-0055",
+        "TRK-MINIAPP-STUDIO-0056",
+        "TRK-MINIAPP-STUDIO-0057"
+      ],
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L473",
+      "aliases": [
+        "U1"
+      ],
+      "role": "section"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0052",
+      "title": "U1-B0 Conversations, questions, approvals",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0051",
+      "criteria": [
+        "Acceptance: conversation, question, and approval flows work end to end.",
+        "Acceptance: the scope matches the accepted B0 definition, nothing implied beyond it."
+      ],
+      "scope": "Accepted scope: handlers and templates live. Verify against the B0 definition. Source: Ultimate Roadmap PII.4.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L475",
+      "aliases": [
+        "U1-B0"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0053",
+      "title": "U1-B1 Apps, spec, deploy pages",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0051",
+      "criteria": [
+        "Acceptance: app lifecycle pages work end to end.",
+        "Acceptance: the scope matches the accepted B1 definition, nothing implied beyond it."
+      ],
+      "scope": "Accepted scope: CRUD, validate, preview, deploy, and retire handlers with templates live. Verify against the B1 definition. Source: Ultimate Roadmap PII.4.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L485",
+      "aliases": [
+        "U1-B1"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0054",
+      "title": "U1-B2 Agent console and connectors",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0051",
+      "criteria": [
+        "Acceptance: attempts, checkpoints, kill, and resume work against a live backend.",
+        "Acceptance: one genuine connector completes list, wizard, test, and create."
+      ],
+      "scope": "Controls live; B2-01A accepted; live proofs pending. Genuine-connector proof pending. Source: Ultimate Roadmap PII.4.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L495",
+      "aliases": [
+        "U1-B2"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0055",
+      "title": "U1-B3 Preview scenes",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0051",
+      "depends_on": [
+        "TRK-MINIAPP-STUDIO-0037"
+      ],
+      "criteria": [
+        "Acceptance: scenes render only states the backend supports, badged honestly.",
+        "Acceptance: no control implies an unsupported preview operation.",
+        "Requires P6-1"
+      ],
+      "scope": "Deploy pages exist; no preview controller. Planned. Source: Ultimate Roadmap PII.4.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L505",
+      "aliases": [
+        "U1-B3"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0056",
+      "title": "U1-B4 Incident and recovery area",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0051",
+      "criteria": [
+        "Acceptance: incident list, RCA workflow, and recovery execution exist with tests.",
+        "Acceptance: the activity feed is not presented as incident management."
+      ],
+      "scope": "No incident routes; activity feed is not incident management. Planned. Source: Ultimate Roadmap PII.4.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L515",
+      "aliases": [
+        "U1-B4"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0057",
+      "title": "U1-B5 Staging, production, release area",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0051",
+      "depends_on": [
+        "TRK-MINIAPP-STUDIO-0043"
+      ],
+      "criteria": [
+        "Acceptance: staging, production, release, and rollback views exist with tests.",
+        "Acceptance: every release control names its required owner authorization.",
+        "Requires P8-1"
+      ],
+      "scope": "No routes; policy only. Planned. Source: Ultimate Roadmap PII.4.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L524",
+      "aliases": [
+        "U1-B5"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0058",
+      "title": "U2 Roadmap B (separate experience, planned)",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0001",
+      "children": [
+        "TRK-MINIAPP-STUDIO-0059"
+      ],
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L534",
+      "aliases": [
+        "U2"
+      ],
+      "role": "section"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0059",
+      "title": "U2-1 Operations workspace IA",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0058",
+      "criteria": [
+        "Acceptance: all 14 areas are specified with role scoping rules.",
+        "Acceptance: the spec names every shared backend contract it reuses."
+      ],
+      "scope": "Design the 14-area operations information architecture for operators, QA, and management with role-scoped views. No code exists; design now, implement behind domain and runtime gates. Never shares IA with Roadmap A; shares design system, identity, contracts, and audit services. Source: Ultimate Roadmap PII.4.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L536",
+      "aliases": [
+        "U2-1"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0060",
+      "title": "R0-R8 productization gates (attach, never renumber)",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0001",
+      "children": [
+        "TRK-MINIAPP-STUDIO-0061",
+        "TRK-MINIAPP-STUDIO-0062",
+        "TRK-MINIAPP-STUDIO-0063",
+        "TRK-MINIAPP-STUDIO-0064",
+        "TRK-MINIAPP-STUDIO-0065",
+        "TRK-MINIAPP-STUDIO-0066",
+        "TRK-MINIAPP-STUDIO-0067",
+        "TRK-MINIAPP-STUDIO-0068",
+        "TRK-MINIAPP-STUDIO-0069"
+      ],
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L549",
+      "aliases": [
+        "R0-R8"
+      ],
+      "role": "section"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0061",
+      "title": "R0 Domain architecture gate",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0060",
+      "depends_on": [
+        "TRK-MINIAPP-STUDIO-0015"
+      ],
+      "criteria": [
+        "Acceptance: each R0 commitment is recorded decided or open with owner.",
+        "Acceptance: no single-tenant shortcut catalog exists.",
+        "Requires P1-1"
+      ],
+      "scope": "Settle tenancy, Automation contract, category rules, and the operating model. Gate: F0 design inputs. Source: Ultimate Roadmap PII.5.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L551",
+      "aliases": [
+        "R0"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0062",
+      "title": "R1 Multi-tenancy and lifecycle gate",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0060",
+      "depends_on": [
+        "TRK-MINIAPP-STUDIO-0061",
+        "TRK-MINIAPP-STUDIO-0003"
+      ],
+      "criteria": [
+        "Acceptance: provisioning, suspension, and offboarding run against the decided topology.",
+        "Acceptance: tenant lifecycle events are auditable per tenant.",
+        "Requires R0, G0-D1"
+      ],
+      "scope": "Deliver hierarchical multi-tenancy plus tenant lifecycle on the decided topology. Gate: R0 plus the D-1 Neon topology ADR. Source: Ultimate Roadmap PII.5.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L562",
+      "aliases": [
+        "R1"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0063",
+      "title": "R2 Catalog gate",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0060",
+      "depends_on": [
+        "TRK-MINIAPP-STUDIO-0062"
+      ],
+      "criteria": [
+        "Acceptance: the catalog lists versioned definitions per tenant scope.",
+        "Acceptance: definition versions are immutable once promoted.",
+        "Requires R1"
+      ],
+      "scope": "Deliver automation catalog, definitions, and versioning on approved tenancy. Gate: R1. Source: Ultimate Roadmap PII.5.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L573",
+      "aliases": [
+        "R2"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0064",
+      "title": "R3 Runtime and engine gate",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0060",
+      "depends_on": [
+        "TRK-MINIAPP-STUDIO-0063",
+        "TRK-MINIAPP-STUDIO-0050"
+      ],
+      "criteria": [
+        "Acceptance: scheduled and dependency-driven executions run with recorded evidence.",
+        "Acceptance: the engine selection matches the recorded evaluation.",
+        "Requires R2, F0-4"
+      ],
+      "scope": "Deliver scheduling, orchestration, and execution runtime on the evaluated engine. Gate: R2 plus the engine decision. Source: Ultimate Roadmap PII.5.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L584",
+      "aliases": [
+        "R3"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0065",
+      "title": "R4 Operations workspace gate",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0060",
+      "depends_on": [
+        "TRK-MINIAPP-STUDIO-0064"
+      ],
+      "criteria": [
+        "Acceptance: operators monitor runs, approvals, and health without source access.",
+        "Acceptance: QA results and SLA views read live runtime state.",
+        "Requires R3"
+      ],
+      "scope": "Deliver the operations, QA, and management workspace on the runtime plus observability contracts. Gate: R3. Source: Ultimate Roadmap PII.5.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L595",
+      "aliases": [
+        "R4"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0066",
+      "title": "R5 Promotion pipeline gate",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0060",
+      "depends_on": [
+        "TRK-MINIAPP-STUDIO-0063",
+        "TRK-MINIAPP-STUDIO-0043"
+      ],
+      "criteria": [
+        "Acceptance: one automation promotes preview to staging to production with evidence.",
+        "Acceptance: rollback restores the prior version with history preserved.",
+        "Requires R2, P8-1"
+      ],
+      "scope": "Deliver per-automation preview, staging, promotion, and rollback on catalog plus environment gates. Gate: R2 plus Phase 8-9 gates. Source: Ultimate Roadmap PII.5.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L606",
+      "aliases": [
+        "R5"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0067",
+      "title": "R6 Onboarding gate",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0060",
+      "depends_on": [
+        "TRK-MINIAPP-STUDIO-0062",
+        "TRK-MINIAPP-STUDIO-0066"
+      ],
+      "criteria": [
+        "Acceptance: a new tenant onboards through the administered flow.",
+        "Acceptance: tenant admins manage only their own scope.",
+        "Requires R1, R5"
+      ],
+      "scope": "Deliver tenant onboarding plus administration on tenancy and promotion. Gate: R1 plus R5. Source: Ultimate Roadmap PII.5.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L617",
+      "aliases": [
+        "R6"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0068",
+      "title": "R7 Metering model gate",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0060",
+      "depends_on": [
+        "TRK-MINIAPP-STUDIO-0067"
+      ],
+      "criteria": [
+        "Acceptance: quota usage is metered per tenant with recorded events.",
+        "Acceptance: no billing or invoicing capability is claimed.",
+        "Requires R6"
+      ],
+      "scope": "Deliver the metering, quota, and model-compatible event schema on onboarded tenants. Billing and invoicing stay DEFERRED by non-goal; the model must not block them. Gate: R6. Source: Ultimate Roadmap PII.5.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L628",
+      "aliases": [
+        "R7"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0069",
+      "title": "R8 Enterprise scale gate",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0060",
+      "depends_on": [
+        "TRK-MINIAPP-STUDIO-0068"
+      ],
+      "criteria": [
+        "Acceptance: capacity and resilience targets are recorded and evidenced.",
+        "Acceptance: governance controls hold at the target scale.",
+        "Requires R7"
+      ],
+      "scope": "Deliver capacity, resilience, and governance at enterprise scale. Enterprise stage, not an immediate commitment. Gate: R7 plus production release management. Source: Ultimate Roadmap PII.5.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L640",
+      "aliases": [
+        "R8"
+      ],
+      "role": "task"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0070",
+      "title": "X1 Threat model completion",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0001",
+      "children": [
+        "TRK-MINIAPP-STUDIO-0071"
+      ],
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L652",
+      "aliases": [
+        "X1"
+      ],
+      "role": "section"
+    },
+    {
+      "id": "TRK-MINIAPP-STUDIO-0071",
+      "title": "X1-T1 Full threat treatment per surface",
+      "kind": "section",
+      "parent_id": "TRK-MINIAPP-STUDIO-0070",
+      "criteria": [
+        "Acceptance: every trust surface has a written STRIDE treatment.",
+        "Acceptance: each finding names controls or explicit residual risk."
+      ],
+      "scope": "Complete the STRIDE-per-surface treatment building on the existing lifecycle threat model. The lifecycle document exists; the per-surface expansion is pending. Source: Ultimate Roadmap PII.6 PII.7 T1.",
+      "source_ref": "miniapp-studio:plans/miniapp-studio-roadmap-v2.md#L654",
+      "aliases": [
+        "X1-T1"
+      ],
+      "role": "task"
+    }
+  ]
+}

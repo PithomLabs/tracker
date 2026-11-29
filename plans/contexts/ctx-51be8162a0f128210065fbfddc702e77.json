@@ -1,0 +1,28 @@
+{
+  "id": "ctx-51be8162a0f128210065fbfddc702e77",
+  "project": "tracker",
+  "task": "TRK-TRACKER-0008",
+  "ledger_sequence": 35,
+  "governance_revision": 21,
+  "fingerprint": "sha256:ac29d6479e730df3d93df76c2275031dd498fd91792ade6d940f0d63ffba2843",
+  "taxonomy_version": "v0",
+  "roadmap_version": "v1",
+  "policy_version": "v1.0.0",
+  "baseline": "v1",
+  "assessment_id": "asm-tracker-20261129-040759.json",
+  "repos": [
+    {
+      "project": "tracker",
+      "repo": "tracker",
+      "path": "/home/chaschel/Documents/go/tracker",
+      "remote": "",
+      "branch": "main",
+      "head": "",
+      "clean": false,
+      "status_porcelain": "",
+      "note": "head: git rev-parse HEAD: exit status 128",
+      "inspected_at": "2026-11-29T05:29:24.972186703Z"
+    }
+  ],
+  "issued_at": "2026-11-29T05:29:24.983076385Z"
+}

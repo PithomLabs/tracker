@@ -1,0 +1,18 @@
+{
+  "name": "tracker",
+  "repos": [
+    {
+      "name": "tracker",
+      "path": "/home/chaschel/Documents/go/tracker",
+      "remote": ""
+    }
+  ],
+  "roadmap_sources": [
+    {"path": "plans/plan4.md", "kind": "markdown"}
+  ],
+  "test_commands": [
+    {"name": "vet", "argv": ["go", "vet", "./..."], "workdir": ""},
+    {"name": "test", "argv": ["go", "test", "-count=1", "./..."], "workdir": ""}
+  ],
+  "policy_version": "v1.0.0"
+}

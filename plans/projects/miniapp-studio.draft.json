@@ -1,0 +1,75 @@
+{
+  "name": "miniapp-studio",
+  "repos": [
+    {
+      "name": "miniapp-studio",
+      "path": "/home/chaschel/Documents/go/miniapp-studio",
+      "remote": "https://github.com/PithomLabs/miniapp-studio"
+    }
+  ],
+  "roadmap_sources": [
+    {
+      "path": "plans/roadmap3_plan.md",
+      "kind": "markdown"
+    },
+    {
+      "path": "plans/roadmap3_plan_review.md",
+      "kind": "markdown"
+    },
+    {
+      "path": "plans/roadmap.md",
+      "kind": "markdown"
+    },
+    {
+      "path": "plans/roadmap2.md",
+      "kind": "markdown"
+    },
+    {
+      "path": "plans/roadmap3.md",
+      "kind": "markdown"
+    },
+    {
+      "path": "plans/roadmap4.md",
+      "kind": "markdown"
+    },
+    {
+      "path": "plans/roadmap5.md",
+      "kind": "markdown"
+    },
+    {
+      "path": "plans/roadmap6.1.md",
+      "kind": "markdown"
+    },
+    {
+      "path": "plans/roadmap6.md",
+      "kind": "markdown"
+    },
+    {
+      "path": "plans/roadmap7.md",
+      "kind": "markdown"
+    }
+  ],
+  "test_commands": [
+    {
+      "name": "go-go",
+      "argv": [
+        "go",
+        "vet",
+        "./..."
+      ],
+      "workdir": "",
+      "suggested": true
+    },
+    {
+      "name": "go-go",
+      "argv": [
+        "go",
+        "test",
+        "./..."
+      ],
+      "workdir": "",
+      "suggested": true
+    }
+  ],
+  "policy_version": "v1.0.0"
+}

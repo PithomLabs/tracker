@@ -1,0 +1,299 @@
+# Plan: Append-Only Governance for Tracker (prompt2)
+
+| Field | Value |
+|---|---|
+| Status | PLAN — no implementation authorized (owner instruction overrides prompt2's "implement directly": plan now, wait for go) |
+| Source prompt | `plans/prompt2.md` (§IMPLEMENT THIS: authoritative state, semantic consistency, append-only governance) |
+| Baseline | Working POC per `plans/execution/final_result.md` + probe package (D-impl-12/13) |
+| Clarification | Asked and answered: existing records migrate as genesis import events (deterministic, idempotent, originals preserved with digests, imports distinguished, nothing fabricated) |
+| Output doc | This file (`plans/prompt2_plan.md`) |
+
+## 0. What prompt2 demands, in one paragraph
+
+Tracker becomes the sole authority for project governance state with every
+authoritative change an immutable appended event: a hash-chained per-project
+event ledger, a versioned per-project semantic contract, immutable context
+snapshots that agents must reference, stale-context detection, an explicit
+proposal → owner-decision → applied-amendment flow, and P/R/V/A separation —
+as an extension of the working POC, filesystem-backed under `plans/`, with
+the 9-operation protocol preserved and 18 acceptance tests green.
+
+## 1. Grounded starting point (verified this session)
+
+What already complies: sessions (write-once + idempotency keys), reports
+(JSONL append), baselines vN (new files), prompts (content-addressed,
+deterministic reuse), policy versions (new files), assessments (new files),
+agent-can't-self-verify (reconcile rules + tests), uniform auth, CLI/MCP/HTTP
+parity, read-only monitored repos, generic core.
+
+Seven concrete violations to fix (all paths verified):
+
+1. `ApproveBaseline` rewrites the baseline file in place
+   (`internal/service/baseline.go`).
+2. `AcceptItem` overwrites one fixed file per task
+   (`plans/records/accept-<project>-<task>.json`).
+3. `AdoptDraft` deletes the draft (`store.Remove`).
+4. Assessment IDs are timestamp-only (`asm-<p>-YYYYMMDD-HHMMSS`) — same-second
+   runs collide and overwrite.
+5. Report IDs derive from `len(existing)+1` — concurrent appends can duplicate;
+   reports have no idempotency keys (only sessions do).
+6. Zero locking anywhere; CLI, `serve`, and MCP are separate processes, so
+   sequence assignment races.
+7. `tracker-release.json` is rewritten per release (acceptable only if
+   reframed as a derived pointer with per-release events behind it).
+
+Missing entirely: event envelope + per-project sequence + hash chain;
+semantic contract registry and versions; context snapshots with revision
+references; report→context references; stale detection; proposal resolution
+(accept/reject/defer); baseline/item/taxonomy amendment flow; chain-verify,
+rebuild, and ledger-inspection commands.
+
+Live data in scope for migration: 3 project manifests (+1 adopted via probe
+flow in tests only), baselines v1×3, 6 session files + reports, 4+ tracker
+assessments, 2+ prompts, 6 records. Originals stay byte-identical in place.
+
+## 2. Key decisions
+
+**D1 — Ledger shape.** One JSONL log per project at
+`plans/ledger/<project>.jsonl`, one envelope per line, fields exactly per
+prompt2 §4 plus `origin: native|imported` and, for imports only,
+`source_path` + `source_sha256`. Same event types for imported and native
+events (behavior must treat them identically); the origin flag is the
+mandated distinction. `event_id` is `evt-<12hex>` random for native events.
+
+**D2 — Hash chain.** `event_hash = sha256(canonical_bytes)` where canonical
+bytes are the envelope with fixed field order including
+`previous_event_hash` (genesis uses `"genesis"`). No new crypto code:
+`crypto/sha256` + `encoding/json` over structs (field order is stable).
+
+**D3 — Concurrency.** Per-project in-process mutex plus `flock` around
+read-tail → assign-sequence → append, so goroutines and separate CLI/serve/
+MCP processes are all safe. Requires `golang.org/x/sys` as a direct
+dependency (already in Studio's graph; Linux-only, documented). Fail closed:
+lock acquisition failure aborts the append, never writes unsequenced.
+
+**D4 — Event vocabulary, verbatim.** Implement prompt2 §5's listed types
+exactly (project/semantic, agent, evaluation, authority groups) plus two
+allowed additions: `PromptPersisted` (§7 requires persisted prompt bytes and
+no listed type covers it) and `ScopeChangeDeferred` (resolve needs a third
+outcome; "at least" permits it). Explicit Go structs per type; shared
+envelope validation. No clever merging — auditability beats brevity.
+
+**D5 — Files stay, ledger rules.** Baselines, prompts, assessments, policies
+remain content files (they are large artifacts); the ledger records an event
+per lifecycle transition referencing each artifact's digest
+(`BaselineProposed/Approved/Rejected`, `PromptPersisted`,
+`AssessmentCreated`, `PolicyPublished`). Current state = deterministic
+projection over the ledger. `plans/projections/` holds rebuildable caches
+(delete-safe, regenerated by `tracker rebuild`). `tracker-release.json`
+becomes an explicit derived pointer backed by per-release events (with a
+random suffix fixing the timestamp-collision flaw).
+
+**D6 — Mutations become events; `store.Remove` is deleted.** Approve,
+accept, adopt, resolve, and amend flows append events and never rewrite:
+baseline approval flips status only in projection; acceptance is one event
+per act (repeat acceptances are separate records, latest wins in
+projection); adopted drafts stay on disk and are excluded by the adoption
+event (no delete anywhere). Removing `Store.Remove` lets the compiler
+enforce append-only on the store path (scratch/temp cleanup stays outside
+the store and is unaffected).
+
+**D7 — Semantic contract.** Per-project versioned term registry:
+`term → {definition, kind, source_refs[], status, since_version}` plus
+track/phase alias maps, seeded at harvest from headings, aliases, and
+criteria keywords (all preserved verbatim, unknowns flagged, nothing
+invented). Versions bump only via the amendment flow. Projected to
+`plans/projections/<project>/taxonomy-vN.json`; history lives in
+`TaxonomyDefined/Amended` + `SemanticMappingAdded` events.
+
+**D8 — Context snapshots.** `get-context` persists an immutable snapshot
+(`ctx-<seq>`: state_revision = ledger head sequence, taxonomy/roadmap/
+policy versions, baseline, latest assessment id, repo states) and emits
+`ContextIssued`; `get-prompt` binds the prompt to the snapshot. Reports
+must carry `--context` (CLI/MCP/HTTP uniformly) — the ONE breaking protocol
+change; submissions without it are rejected, and imported history is marked
+`context_unknown` rather than backfilled.
+
+**D9 — Stale detection.** Assessment compares each report's snapshot
+revision against the head revision at assess time; mismatches set
+`stale_context: true` with a gap entry ("submitted under revision N,
+head is M — reconcile and re-report"). Old reports are never
+reinterpreted; baseline-version changes additionally require a fresh
+context for new submissions on affected tasks.
+
+**D10 — One amendment mechanism.** All change requests (item edits,
+criteria/dependency changes, taxonomy corrections, scope changes) are
+`propose-scope` submissions with a structured `amendment` payload;
+`resolve-proposal --decision accept|reject|defer` (owner-only) emits the
+decision event, and acceptance applies `TaskAmended` /
+`AcceptanceCriteriaAmended` / `DependencyChanged` / `TaxonomyAmended` /
+`RoadmapAmended` events plus a new proposed baseline version. No separate
+edit APIs exist, so the forbidden list in prompt2 §3 holds by construction.
+
+**D11 — Migration (per owner answer).** `tracker migrate-ledger` with
+`--dry-run` (default) and `--apply`: deterministic order (projects α →
+baselines → prompts → policy → sessions → reports → assessments →
+approvals/records), deterministic IDs
+(`evt-<12hex of kind+source_path+source_sha256>`), original timestamps and
+actors preserved verbatim, approvals recorded ONLY where files evidence
+them (`approved_at` present, accept file present), everything else marked
+`origin: imported` with source path + digest. Idempotent: re-run emits zero
+new events and the chain hash is unchanged (asserted by test). Originals
+are never moved, renamed, or rewritten.
+
+**D12 — Policy amendment.** The append-only invariant enters the permanent
+policy as v1.1.0 through the policy's own versioned-amendment rule, with
+existing prompts remaining valid (policy is referenced by version).
+
+## 3. Approach
+
+Extend, don't rewrite: the service layer, protocol ops, reconcile rules,
+adapters, dashboard, and Sprite lane keep working throughout, with the
+ledger introduced underneath them in dependency order (ledger → contract →
+snapshots → event-ified mutations → resolution → migration → parity E2E).
+Each phase lands with the full existing suite green plus its new tests; CLI
+changes are additive except the single breaking `--context` requirement,
+which ships with an explicit migration note. No new infrastructure beyond
+one `x/sys` dependency for file locking; no database, no daemon, no schema
+registry beyond versioned Go structs.
+
+## 4. Work plan
+
+**WP0 — Baseline + policy.** Re-verify repo HEADs and the §1 audit; add
+`plans/ledger/`, `plans/projections/`; publish policy v1.1.0 (append-only
+invariant). Exit: tree matches this plan's §1; policy versioned.
+
+**WP1 — Ledger core (`internal/ledger`).** Envelope struct + validation,
+atomic append (mutex + flock, sequence assignment, duplicate-ID and
+idempotency-key rejection), ordered/project reads, `VerifyChain`, `Head`,
+deterministic `Project` reducer. Unit tests: append/order, dup-ID and
+dup-key rejection, tamper detection (flip a byte → verify fails at that
+sequence), 50-goroutine concurrent append integrity, projection rebuild
+equality. Exit: package green in isolation.
+
+**WP2 — Semantic contract.** Term registry types + harvest seeding (headings,
+aliases, criteria terms; unknowns flagged), `TaxonomyDefined` on import,
+versioned projection files, contract read API for context assembly.
+Integration tests on miniapp docs (G0/Class taxonomy), Studio UR (tracks/
+phases/B/R series), and synthetic OKRs — all three preserved verbatim with
+zero core changes. Exit: three contracts projected, terms traceable to
+source refs.
+
+**WP3 — Snapshots + report references + stale detection.** Snapshot issuance
+and persistence in `get-context`; prompt binding; required `--context` (and
+MCP/HTTP equivalents) on all submissions; `stale_context` marking in
+`assess`; imported history reads as `context_unknown`. Tests: snapshot
+immutability (re-fetch identical), missing-context rejection on all three
+transports, stale flagging after an amendment (no reinterpretation), old
+prompt determinism unchanged. Exit: protocol change complete with parity.
+
+**WP4 — Event-ify mutations.** Convert approve/accept/adopt/assess/prompt/
+release flows to emit events (per D5/D6); fix ID collisions (random suffix
+on assessments and release records; content-derived report IDs replaced by
+`evt`-style unique IDs while keeping human-readable sequence labels);
+delete `Store.Remove` and its call. Tests: approve twice appends twice with
+history intact; repeat acceptance yields two events, latest-wins projection;
+adopt leaves draft bytes on disk; full existing suite still green. Exit:
+`grep -rn Remove internal/store` shows only tests; zero rewrites remain.
+
+**WP5 — Resolution + amendment application.** `resolve-proposal` (owner-only,
+accept/reject/defer) and the application engine for structured amendment
+payloads (item/criteria/dependency/taxonomy/roadmap), producing new
+proposed baseline versions + taxonomy versions. Tests: accept path applies
+events and bumps versions; reject/defer change nothing but the decision
+record; unauthorized (agent-role) resolution refused; forbidden-op list
+verified absent from CLI/MCP/HTTP surfaces by enumeration test. Exit:
+proposal lifecycle demonstrable end to end.
+
+**WP6 — Inspection + verification commands.** `ledger-verify` (chain check
+per project), `rebuild` (drop projections, regenerate, byte-compare),
+`ledger-head`, `ledger-log` (human-readable tail). Tests: verify passes on
+clean ledgers, names the first broken sequence on tampered ones; rebuild
+after `rm -rf plans/projections` reproduces identical bytes. Exit: operators
+can audit and repair projections without touching history.
+
+**WP7 — Migration.** `migrate-ledger --dry-run|--apply` per D11, covering
+projects, baselines, prompts, policy, sessions, reports, assessments,
+approvals, and records; skips sprite transcripts (operational, not
+governance — documented). Tests: dry-run changes nothing; apply produces
+the exact expected event multiset; re-apply emits zero events with identical
+chain hash; every imported event carries source path + digest matching the
+untouched original; approvals exist only where files evidence them; spot
+check that projections over imported events reproduce current baselines and
+the latest assessments' verdicts. Exit: live `plans/` migrated, originals
+byte-identical (verified by digest comparison).
+
+**WP8 — Parity E2E + docs + result.** Full report → assess → follow-up cycle
+with versions and one stale-context case across CLI, then the same cycle
+via MCP and HTTP asserting identical outcomes; three-project dogfood
+re-assessment; GEA dashboard smoke (it reads through the same service);
+`gofmt`/`vet`/full suite; `plans/policy/v1.1.0.md` live; README/DEV updates;
+`plans/execution/append-only-governance-result.md` per prompt2 §15 with
+exact commands, results, and limitations. Exit: all 18 acceptance tests
+(§5) green and the result file complete.
+
+## 5. Validation plan (prompt2 §13, mapped to concrete tests)
+
+1. Versioned context retrieval → WP3 test: `get-context` returns snapshot
+   with all revision fields; snapshot re-fetch byte-identical.
+2. Context carries real taxonomy → WP2 test: context embeds the project's
+   projected terms with source refs (assert a Studio track + a framework
+   G0 term present verbatim).
+3. Taxonomies coexist → WP2 integration test: miniapp + Studio + OKR
+   fixtures import with zero core changes; term registries disjoint.
+4. Submissions append → WP1/WP4 tests: every submit path grows the ledger
+   by exactly one event; byte-diff of prior lines empty.
+5. No overwrite/delete via agent ops → WP5 enumeration test over
+   CLI/MCP/HTTP surfaces + `store.Remove` deleted (compile-time proof).
+6. Corrections preserve history → WP4/WP5 tests: approve-twice, repeat
+   acceptance, superseded proposal all visible in log order.
+7. Idempotency → WP1 test: same key twice yields one logical event (second
+   returns original receipt); WP4 extends keys to reports.
+8. Concurrent appends → WP1 50-goroutine test (sequences dense, chain
+   verifies) + WP8 manual two-process CLI append check recorded.
+9. Tamper detection → WP1/WP6 tests: flip one byte → `ledger-verify` names
+   the exact first broken sequence.
+10. Deterministic reconstruction → WP1 test: replay log twice → identical
+    projection bytes.
+11. Rebuild without loss → WP6 test: delete projections, rebuild, compare.
+12. Correct version references → WP3 test: submitted snapshot/taxonomy/
+    roadmap/policy refs resolve; wrong ones rejected.
+13. Stale detection → WP3 test: amend after snapshot → report flagged
+    stale, original bytes untouched, new context issued.
+14. Claims never verify → existing reconcile tests kept + WP8 E2E:
+    completion-only item stays `implemented-unverified`.
+15. Owner-only approval → WP5 test: resolution without owner role refused;
+    acceptance/approval events require the owner actor.
+16. Immutable traceable assessments → WP4 test: assessments reference
+    sequence + snapshot + evidence digests; re-assess appends, never edits.
+17. Transport parity → WP3/WP8 tests: CLI/MCP/HTTP run the same cycle with
+    identical outcomes (the existing parity tests extended).
+18. Source edits don't touch governance → WP8 test: modify + commit a
+    fixture repo, prove ledger bytes unchanged (extends the read-only
+    guarantee to the new store paths).
+
+Plus prompt2's required integration coverage: miniapp + Studio structures
+(WP2/WP8, reusing the live baselines) and synthetic OKRs (WP2 fixture).
+
+## 6. Risks, non-goals, open questions
+
+**Risks.** (1) `flock` is Linux-only — acceptable (POC runs Linux; gate with
+build tags and a clear error elsewhere). (2) Vocabulary size (~40 types) —
+mitigated by table-driven envelope handling and shared validation; reject
+any urge to add more types mid-stream. (3) Migration edge cases (orphan
+reports, accept files for unknown tasks, clock skew in originals) — rule:
+import with flags (`orphan`, `context_unknown`), never repair or invent.
+(4) Scope creep into item-level editing UI — refused: amendments flow only
+through proposals + resolve.
+
+**Non-goals.** No database, no daemon/scheduler, no GitHub API, no push
+notifications, no conversational agent, no cross-project events, no
+encryption/at-rest access control beyond filesystem permissions (prompt2
+§4's threat model stands: application-boundary enforcement only), no
+dashboard rewrite (it reads the same service).
+
+**Open questions.** None remaining — the one material question (migration
+approach) was asked and answered (genesis import with the owner's five
+constraints, honored in D11/WP7). Proceeding to implementation needs only
+the owner's go.
+

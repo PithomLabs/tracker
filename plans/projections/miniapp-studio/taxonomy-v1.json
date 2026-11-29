@@ -1,0 +1,233 @@
+{
+  "project": "miniapp-studio",
+  "version": "v1",
+  "terms": [
+    {
+      "term": "10",
+      "kind": "reference-id",
+      "source_refs": [
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L291"
+      ],
+      "status": "unreviewed",
+      "since_version": "v1"
+    },
+    {
+      "term": "11",
+      "kind": "reference-id",
+      "source_refs": [
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L301"
+      ],
+      "status": "unreviewed",
+      "since_version": "v1"
+    },
+    {
+      "term": "12",
+      "kind": "reference-id",
+      "source_refs": [
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L316"
+      ],
+      "status": "unreviewed",
+      "since_version": "v1"
+    },
+    {
+      "term": "13",
+      "kind": "reference-id",
+      "source_refs": [
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L322"
+      ],
+      "status": "unreviewed",
+      "since_version": "v1"
+    },
+    {
+      "term": "14",
+      "kind": "reference-id",
+      "source_refs": [
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L332"
+      ],
+      "status": "unreviewed",
+      "since_version": "v1"
+    },
+    {
+      "term": "2.1",
+      "kind": "reference-id",
+      "source_refs": [
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L32"
+      ],
+      "status": "unreviewed",
+      "since_version": "v1"
+    },
+    {
+      "term": "2.2",
+      "kind": "reference-id",
+      "source_refs": [
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L46"
+      ],
+      "status": "unreviewed",
+      "since_version": "v1"
+    },
+    {
+      "term": "2.3",
+      "kind": "reference-id",
+      "source_refs": [
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L53"
+      ],
+      "status": "unreviewed",
+      "since_version": "v1"
+    },
+    {
+      "term": "2026-11-27",
+      "kind": "reference-id",
+      "source_refs": [
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L346"
+      ],
+      "status": "unreviewed",
+      "since_version": "v1"
+    },
+    {
+      "term": "4.1",
+      "kind": "reference-id",
+      "source_refs": [
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L85"
+      ],
+      "status": "unreviewed",
+      "since_version": "v1"
+    },
+    {
+      "term": "4.2",
+      "kind": "reference-id",
+      "source_refs": [
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L100"
+      ],
+      "status": "unreviewed",
+      "since_version": "v1"
+    },
+    {
+      "term": "4.3",
+      "kind": "reference-id",
+      "source_refs": [
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L104"
+      ],
+      "status": "unreviewed",
+      "since_version": "v1"
+    },
+    {
+      "term": "9.1",
+      "kind": "reference-id",
+      "source_refs": [
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L197"
+      ],
+      "status": "unreviewed",
+      "since_version": "v1"
+    },
+    {
+      "term": "9.2",
+      "kind": "reference-id",
+      "source_refs": [
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L208"
+      ],
+      "status": "unreviewed",
+      "since_version": "v1"
+    },
+    {
+      "term": "9.3",
+      "kind": "reference-id",
+      "source_refs": [
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L259"
+      ],
+      "status": "unreviewed",
+      "since_version": "v1"
+    },
+    {
+      "term": "9.4",
+      "kind": "reference-id",
+      "source_refs": [
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L278"
+      ],
+      "status": "unreviewed",
+      "since_version": "v1"
+    },
+    {
+      "term": "F0",
+      "kind": "reference-id",
+      "source_refs": [
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L391"
+      ],
+      "status": "unreviewed",
+      "since_version": "v1"
+    },
+    {
+      "term": "Prompt31.1",
+      "kind": "reference-id",
+      "source_refs": [
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L346"
+      ],
+      "status": "unreviewed",
+      "since_version": "v1"
+    },
+    {
+      "term": "W1",
+      "kind": "reference-id",
+      "source_refs": [
+        "miniapp-studio:plans/owner-gate-results.md#L1"
+      ],
+      "status": "unreviewed",
+      "since_version": "v1"
+    },
+    {
+      "term": "section",
+      "kind": "item-kind",
+      "source_refs": [
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L1",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L100",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L104",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L110",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L148",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L15",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L161",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L174",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L195",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L197",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L208",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L259",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L278",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L28",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L291",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L301",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L316",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L32",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L322",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L332",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L346",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L348",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L362",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L391",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L393",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L412",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L422",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L439",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L441",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L46",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L460",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L470",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L494",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L506",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L516",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L53",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L59",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L81",
+        "miniapp-studio:plans/miniapp-studio-ultimate-roadmap.md#L85",
+        "miniapp-studio:plans/owner-gate-results.md#L1",
+        "miniapp-studio:plans/owner-gate-results.md#L13",
+        "miniapp-studio:plans/owner-gate-results.md#L17",
+        "miniapp-studio:plans/owner-gate-results.md#L21",
+        "miniapp-studio:plans/owner-gate-results.md#L25",
+        "miniapp-studio:plans/owner-gate-results.md#L29",
+        "miniapp-studio:plans/owner-gate-results.md#L33",
+        "miniapp-studio:plans/owner-gate-results.md#L46",
+        "miniapp-studio:plans/owner-gate-results.md#L9"
+      ],
+      "status": "unreviewed",
+      "since_version": "v1"
+    }
+  ]
+}
