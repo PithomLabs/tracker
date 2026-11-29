@@ -67,3 +67,8 @@ export TRACKER_CREDENTIAL=<token>   # or pass --credential per command
   as deferred, never simulated.
 - No commits: the working tree is the deliverable; monitored repos stay
   read-only (Tracker never writes outside its own root).
+
+
+## License
+
+MIT
